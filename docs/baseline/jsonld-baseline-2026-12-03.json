@@ -1,0 +1,4465 @@
+{
+  "captured": "2026-12-03",
+  "pages": [
+    {
+      "key": "live-home",
+      "source": "live",
+      "url": "https://blog.anna.kiwi/",
+      "title": "Home",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json",
+            "class": "yoast-schema-graph"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebPage",
+                "@id": "https://anna.kiwi/anna-meanders-3/",
+                "url": "https://anna.kiwi/anna-meanders-3/",
+                "name": "Home",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/#website"
+                },
+                "about": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "datePublished": "2021-08-21T04:48:20+00:00",
+                "dateModified": "2026-11-08T00:23:40+00:00",
+                "description": "The tales of Anna, a Kiwi Adventurer, blogger & nomad. Sharing stories of travel, food, culture, & kindness from 8 years on the road.",
+                "breadcrumb": {
+                  "@id": "https://anna.kiwi/anna-meanders-3/#breadcrumb"
+                },
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://anna.kiwi/anna-meanders-3/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://anna.kiwi/anna-meanders-3/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://blog.anna.kiwi/#website",
+                "url": "https://blog.anna.kiwi/",
+                "name": "Anna McPhee",
+                "description": "Author of What Machines Can&#039;t Replace. Engineer, writer, and systems thinker.",
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "alternateName": "anna.kiwi",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://blog.anna.kiwi/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": [
+                  "Person",
+                  "Organization"
+                ],
+                "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a",
+                "name": "Anna McPhee",
+                "pronouns": "she/her",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "en-AU",
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "width": 900,
+                  "height": 900,
+                  "caption": "Anna McPhee"
+                },
+                "logo": {
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1"
+                },
+                "description": "Finding connections in code, words, and wildflowers",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "name": "description",
+          "content": "The tales of Anna, a Kiwi Adventurer, blogger & nomad. Sharing stories of travel, food, culture, & kindness from 8 years on the road."
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:title",
+          "content": "Home"
+        },
+        {
+          "property": "og:description",
+          "content": "The tales of Anna, a Kiwi Adventurer, blogger & nomad. Sharing stories of travel, food, culture, & kindness from 8 years on the road."
+        },
+        {
+          "property": "og:url",
+          "content": "https://anna.kiwi/anna-meanders-3/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-11-08T00:23:40+00:00"
+        },
+        {
+          "property": "og:image",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna.png?fit=1200%2C675&quality=80&ssl=1"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "675"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "generator",
+          "content": "Site Kit by Google 1.193.0"
+        },
+        {
+          "property": "fediverse:creator",
+          "name": "fediverse:creator",
+          "content": "kiwi@blog.anna.kiwi"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=270%2C270&quality=80&ssl=1"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://anna.kiwi/anna-meanders-3/"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//secure.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//www.googletagmanager.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//widgets.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//s0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//0.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//1.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//2.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//i0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//c0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » Feed",
+          "href": "https://blog.anna.kiwi/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (JSON)",
+          "type": "application/json+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2F"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (XML)",
+          "type": "text/xml+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2F&format=xml"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "all-css-a8f65e1c7f595961f4253e2f5ab4e63d",
+          "href": "https://blog.anna.kiwi/_jb_static/??8daf39f538",
+          "type": "text/css",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "all-css-a8f65e1c7f595961f4253e2f5ab4e63d",
+          "href": "https://blog.anna.kiwi/_jb_static/??8daf39f538",
+          "type": "text/css",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "https://api.w.org/",
+          "href": "https://blog.anna.kiwi/wp-json/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "JSON",
+          "type": "application/json",
+          "href": "https://blog.anna.kiwi/wp-json/wp/v2/pages/86592"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=32%2C32&quality=80&ssl=1",
+          "sizes": "32x32"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=192%2C192&quality=80&ssl=1",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=180%2C180&quality=80&ssl=1"
+        }
+      ]
+    },
+    {
+      "key": "live-book-post",
+      "source": "live",
+      "url": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/",
+      "title": "My book has a publish date (And I need your help.) by Anna McPhee",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json",
+            "class": "yoast-schema-graph"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#article",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+                },
+                "author": {
+                  "name": "Anna McPhee",
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "headline": "My book has a publish date (And I need your help.)",
+                "datePublished": "2026-05-18T11:10:58+00:00",
+                "dateModified": "2026-05-18T11:17:45+00:00",
+                "mainEntityOfPage": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+                },
+                "wordCount": 648,
+                "commentCount": 0,
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "image": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#primaryimage"
+                },
+                "thumbnailUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png?fit=1428%2C1018&quality=80&ssl=1",
+                "articleSection": [
+                  "Blog",
+                  "Making &amp; Growing"
+                ],
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "CommentAction",
+                    "name": "Comment",
+                    "target": [
+                      "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#respond"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/",
+                "url": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/",
+                "name": "My book has a publish date (And I need your help.) by Anna McPhee",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#primaryimage"
+                },
+                "image": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#primaryimage"
+                },
+                "thumbnailUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png?fit=1428%2C1018&quality=80&ssl=1",
+                "datePublished": "2026-05-18T11:10:58+00:00",
+                "dateModified": "2026-05-18T11:17:45+00:00",
+                "breadcrumb": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#breadcrumb"
+                },
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "ImageObject",
+                "inLanguage": "en-AU",
+                "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#primaryimage",
+                "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png?fit=1428%2C1018&quality=80&ssl=1",
+                "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png?fit=1428%2C1018&quality=80&ssl=1",
+                "width": 1428,
+                "height": 1018
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://anna.kiwi/anna-meanders-3/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/category/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "My book has a publish date (And I need your help.)"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://blog.anna.kiwi/#website",
+                "url": "https://blog.anna.kiwi/",
+                "name": "Anna McPhee",
+                "description": "Author of What Machines Can&#039;t Replace. Engineer, writer, and systems thinker.",
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "alternateName": "anna.kiwi",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://blog.anna.kiwi/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": [
+                  "Person",
+                  "Organization"
+                ],
+                "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a",
+                "name": "Anna McPhee",
+                "pronouns": "she/her",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "en-AU",
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "width": 900,
+                  "height": 900,
+                  "caption": "Anna McPhee"
+                },
+                "logo": {
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1"
+                },
+                "description": "Finding connections in code, words, and wildflowers",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ],
+                "url": "https://blog.anna.kiwi/author/kiwi/"
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:title",
+          "content": "My book has a publish date (And I need your help.) by Anna McPhee"
+        },
+        {
+          "property": "og:description",
+          "content": "What Machines Can't Replace is coming in August 2026. Pre-orders are open, and I'm looking for ARC readers, blurbs, and a long-shot foreword."
+        },
+        {
+          "property": "og:url",
+          "content": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:author",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-05-18T11:10:58+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-05-18T11:17:45+00:00"
+        },
+        {
+          "property": "og:image",
+          "content": "https://blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1428"
+        },
+        {
+          "property": "og:image:height",
+          "content": "1018"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "name": "author",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:label1",
+          "content": "Written by"
+        },
+        {
+          "name": "twitter:data1",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        },
+        {
+          "name": "twitter:data2",
+          "content": "3 minutes"
+        },
+        {
+          "name": "generator",
+          "content": "Site Kit by Google 1.193.0"
+        },
+        {
+          "property": "fediverse:creator",
+          "name": "fediverse:creator",
+          "content": "kiwi@blog.anna.kiwi"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=270%2C270&quality=80&ssl=1"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//secure.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//www.googletagmanager.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//widgets.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//s0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//0.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//1.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//2.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//i0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//c0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » Feed",
+          "href": "https://blog.anna.kiwi/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (JSON)",
+          "type": "application/json+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fmy-book-has-a-publish-date-and-i-need-your-help%2F"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (XML)",
+          "type": "text/xml+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fmy-book-has-a-publish-date-and-i-need-your-help%2F&format=xml"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "all-css-b844c1bc82ba4702182329bed6e7a02a",
+          "href": "https://blog.anna.kiwi/_jb_static/??f07dfbf6d6",
+          "type": "text/css",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "all-css-b844c1bc82ba4702182329bed6e7a02a",
+          "href": "https://blog.anna.kiwi/_jb_static/??f07dfbf6d6",
+          "type": "text/css",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "grunion.css-css",
+          "href": "https://blog.anna.kiwi/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/../dist/contact-form/css/grunion.css?ver=16.5-a.7",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "grunion.css-css",
+          "href": "https://blog.anna.kiwi/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/../dist/contact-form/css/grunion.css?ver=16.5-a.7",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "jetpack-forms-layout-css",
+          "href": "https://blog.anna.kiwi/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/../dist/contact-form/css/jetpack-forms-layout.css?ver=16.5-a.7",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "jetpack-forms-layout-css",
+          "href": "https://blog.anna.kiwi/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/../dist/contact-form/css/jetpack-forms-layout.css?ver=16.5-a.7",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "https://api.w.org/",
+          "href": "https://blog.anna.kiwi/wp-json/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "JSON",
+          "type": "application/json",
+          "href": "https://blog.anna.kiwi/wp-json/wp/v2/posts/114187"
+        },
+        {
+          "element": "link",
+          "rel": "modulepreload",
+          "href": "https://blog.anna.kiwi/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9",
+          "id": "@wordpress/interactivity-js-modulepreload",
+          "data-wp-fetchpriority": "low"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "ActivityPub (JSON)",
+          "type": "application/activity+json",
+          "href": "https://blog.anna.kiwi/?p=114187"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=32%2C32&quality=80&ssl=1",
+          "sizes": "32x32"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=192%2C192&quality=80&ssl=1",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=180%2C180&quality=80&ssl=1"
+        }
+      ]
+    },
+    {
+      "key": "live-oaxaca",
+      "source": "live",
+      "url": "https://blog.anna.kiwi/blog/places-people/oaxaca-market-guide/",
+      "title": "Oaxaca guide: how to shop for produce at the market",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json",
+            "class": "yoast-schema-graph"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#article",
+                "isPartOf": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+                },
+                "author": {
+                  "name": "Anna McPhee",
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "headline": "Oaxaca guide: how to shop for produce at the market",
+                "datePublished": "2022-02-21T03:52:19+00:00",
+                "dateModified": "2025-08-06T12:13:11+00:00",
+                "mainEntityOfPage": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+                },
+                "wordCount": 1137,
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "image": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#primaryimage"
+                },
+                "thumbnailUrl": "",
+                "keywords": [
+                  "Food",
+                  "Guides",
+                  "Mexico",
+                  "Oaxaca"
+                ],
+                "articleSection": [
+                  "Places &amp; People"
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/",
+                "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/",
+                "name": "Oaxaca guide: how to shop for produce at the market",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#primaryimage"
+                },
+                "image": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#primaryimage"
+                },
+                "thumbnailUrl": "",
+                "datePublished": "2022-02-21T03:52:19+00:00",
+                "dateModified": "2025-08-06T12:13:11+00:00",
+                "description": "Access to fresh & delicious produce is one of the best things about living in Oaxaca, Mexico. How to shop for produce at Oaxaca markets.",
+                "breadcrumb": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#breadcrumb"
+                },
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "ImageObject",
+                "inLanguage": "en-AU",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#primaryimage",
+                "url": "",
+                "contentUrl": ""
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://anna.kiwi/anna-meanders-3/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/category/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Places &amp; People",
+                    "item": "https://anna.kiwi/category/blog/places-people/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 5,
+                    "name": "Oaxaca guide: how to shop for produce at the market"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://blog.anna.kiwi/#website",
+                "url": "https://blog.anna.kiwi/",
+                "name": "Anna McPhee",
+                "description": "Author of What Machines Can&#039;t Replace. Engineer, writer, and systems thinker.",
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "alternateName": "anna.kiwi",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://blog.anna.kiwi/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": [
+                  "Person",
+                  "Organization"
+                ],
+                "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a",
+                "name": "Anna McPhee",
+                "pronouns": "she/her",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "en-AU",
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "width": 900,
+                  "height": 900,
+                  "caption": "Anna McPhee"
+                },
+                "logo": {
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1"
+                },
+                "description": "Finding connections in code, words, and wildflowers",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ],
+                "url": "https://blog.anna.kiwi/author/kiwi/"
+              },
+              {
+                "@type": "HowTo",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#howto-1",
+                "name": "Oaxaca guide: how to shop for produce at the market",
+                "mainEntityOfPage": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#article"
+                },
+                "description": "<strong>How to prepare fresh produce from the market in Mexico. </strong>This is done right when you get home from the mercado, before putting them away into the fridge and cupboards! It can take a little time, but it's worth it to know all of your fruits, vegetables &amp; salads are safe to eat right off the shelf. ",
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644859842315",
+                    "name": "Trim &amp; shake",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "Shake off any visible dirt, and trim off things like roots, old leaves, and any parts of the fruit or vegetable which look undesirable/bad. It'll go a long way to cleaning them if the dirt is already off!"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644859927878",
+                    "name": "Rinse them off",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "Take your produce and give them a rinse off in some water to get any loose dirt and particals off, it doesn't need to be purified water at this point -  under the tap is just fine"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644860048486",
+                    "name": "Soak &amp; Sanitise",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "You can buy microdyn from just about any supermarket, and many mini-marts and oxxos. It's a disinfecting liquid, and you add a few drops to a bowl of water, then put in your produce to soak. I tend to leave things up to 15 minutes - especially those which collect a lot of dirt and don't have a peel or skin, such as lettuces and fresh herbs. Some fruits in particular such as rasberries and strawberries can become waterlogged, so in those cases I soak them a bit less and/or use a separate citrus seed oil spray on them."
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644860488389",
+                    "name": "Drain &amp; dry",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "Once they are finished soaking, leave them to dry. I like using a drying rack, or a colander. The most important thing is to place them somewhere clean, and not right back on the surface you were preparing the pre-soaked produce on."
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644860537765",
+                    "name": "Into the fridge and onto the shelves!",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "Now, place your produce however you like to store them. It doesn't matter how, the main thing here is that you don't put them back into the bags or containers they arrived in unless the containers have also been thoroughly washed & sanitised. Otherwise you will just be undoing all your hard work!"
+                      }
+                    ]
+                  }
+                ],
+                "inLanguage": "en-AU"
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "name": "description",
+          "content": "Access to fresh & delicious produce is one of the best things about living in Oaxaca, Mexico. How to shop for produce at Oaxaca markets."
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:title",
+          "content": "Oaxaca guide: how to shop for produce at the market"
+        },
+        {
+          "property": "og:description",
+          "content": "Access to fresh & delicious produce is one of the best things about living in Oaxaca, Mexico. How to shop for produce at Oaxaca markets."
+        },
+        {
+          "property": "og:url",
+          "content": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:author",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2022-02-21T03:52:19+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2025-08-06T12:13:11+00:00"
+        },
+        {
+          "property": "og:image",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna.png?fit=1200%2C675&quality=80&ssl=1"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "675"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "name": "author",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:label1",
+          "content": "Written by"
+        },
+        {
+          "name": "twitter:data1",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        },
+        {
+          "name": "twitter:data2",
+          "content": "7 minutes"
+        },
+        {
+          "name": "generator",
+          "content": "Site Kit by Google 1.193.0"
+        },
+        {
+          "property": "fediverse:creator",
+          "name": "fediverse:creator",
+          "content": "kiwi@blog.anna.kiwi"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=270%2C270&quality=80&ssl=1"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//secure.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//www.googletagmanager.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//widgets.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//s0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//0.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//1.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//2.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//i0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//c0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » Feed",
+          "href": "https://blog.anna.kiwi/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (JSON)",
+          "type": "application/json+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fplaces-people%2Foaxaca-market-guide%2F"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (XML)",
+          "type": "text/xml+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fplaces-people%2Foaxaca-market-guide%2F&format=xml"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "all-css-b602e109601011413dc59bab73f9b0f7",
+          "href": "https://blog.anna.kiwi/_jb_static/??96ee21ebbc",
+          "type": "text/css",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "all-css-b602e109601011413dc59bab73f9b0f7",
+          "href": "https://blog.anna.kiwi/_jb_static/??96ee21ebbc",
+          "type": "text/css",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "https://api.w.org/",
+          "href": "https://blog.anna.kiwi/wp-json/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "JSON",
+          "type": "application/json",
+          "href": "https://blog.anna.kiwi/wp-json/wp/v2/posts/87943"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "ActivityPub (JSON)",
+          "type": "application/activity+json",
+          "href": "https://blog.anna.kiwi/?p=87943"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=32%2C32&quality=80&ssl=1",
+          "sizes": "32x32"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=192%2C192&quality=80&ssl=1",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=180%2C180&quality=80&ssl=1"
+        }
+      ]
+    },
+    {
+      "key": "live-mcp-post",
+      "source": "live",
+      "url": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/",
+      "title": "Bridging Vibe Coding to Production with MCP by Anna McPhee",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json",
+            "class": "yoast-schema-graph"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/#article",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/"
+                },
+                "author": {
+                  "name": "Anna McPhee",
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "headline": "Bridging Vibe Coding to Production with MCP",
+                "datePublished": "2025-11-23T23:37:27+00:00",
+                "dateModified": "2026-05-02T00:42:52+00:00",
+                "mainEntityOfPage": {
+                  "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/"
+                },
+                "wordCount": 954,
+                "commentCount": 0,
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "image": {
+                  "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/#primaryimage"
+                },
+                "thumbnailUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/11/image-3-scaled.png?fit=2560%2C1260&quality=80&ssl=1",
+                "keywords": [
+                  "Artificial Intelligence",
+                  "MCP",
+                  "Speaking",
+                  "Technical Work"
+                ],
+                "articleSection": [
+                  "Blog",
+                  "Work &amp; Systems"
+                ],
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "CommentAction",
+                    "name": "Comment",
+                    "target": [
+                      "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/#respond"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/",
+                "url": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/",
+                "name": "Bridging Vibe Coding to Production with MCP by Anna McPhee",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/#primaryimage"
+                },
+                "image": {
+                  "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/#primaryimage"
+                },
+                "thumbnailUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/11/image-3-scaled.png?fit=2560%2C1260&quality=80&ssl=1",
+                "datePublished": "2025-11-23T23:37:27+00:00",
+                "dateModified": "2026-05-02T00:42:52+00:00",
+                "breadcrumb": {
+                  "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/#breadcrumb"
+                },
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "ImageObject",
+                "inLanguage": "en-AU",
+                "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/#primaryimage",
+                "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/11/image-3-scaled.png?fit=2560%2C1260&quality=80&ssl=1",
+                "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/11/image-3-scaled.png?fit=2560%2C1260&quality=80&ssl=1",
+                "width": 2560,
+                "height": 1260
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://anna.kiwi/anna-meanders-3/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/category/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Work &amp; Systems",
+                    "item": "https://anna.kiwi/category/blog/work-systems/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 5,
+                    "name": "Bridging Vibe Coding to Production with MCP"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://blog.anna.kiwi/#website",
+                "url": "https://blog.anna.kiwi/",
+                "name": "Anna McPhee",
+                "description": "Author of What Machines Can&#039;t Replace. Engineer, writer, and systems thinker.",
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "alternateName": "anna.kiwi",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://blog.anna.kiwi/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": [
+                  "Person",
+                  "Organization"
+                ],
+                "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a",
+                "name": "Anna McPhee",
+                "pronouns": "she/her",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "en-AU",
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "width": 900,
+                  "height": 900,
+                  "caption": "Anna McPhee"
+                },
+                "logo": {
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1"
+                },
+                "description": "Finding connections in code, words, and wildflowers",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ],
+                "url": "https://blog.anna.kiwi/author/kiwi/"
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:title",
+          "content": "Bridging Vibe Coding to Production with MCP by Anna McPhee"
+        },
+        {
+          "property": "og:description",
+          "content": "I asked AI to remove my boyfriend from a photo - it gave me a different man and a jungle background. At Web Directions Dev Summit, I used this to show why AI needs context. Without it, you get statistical averages instead of solutions."
+        },
+        {
+          "property": "og:url",
+          "content": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:author",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2025-11-23T23:37:27+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-05-02T00:42:52+00:00"
+        },
+        {
+          "property": "og:image",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/11/image-3-scaled.png?fit=2560%2C1260&quality=80&ssl=1"
+        },
+        {
+          "property": "og:image:width",
+          "content": "2560"
+        },
+        {
+          "property": "og:image:height",
+          "content": "1260"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "name": "author",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:label1",
+          "content": "Written by"
+        },
+        {
+          "name": "twitter:data1",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        },
+        {
+          "name": "twitter:data2",
+          "content": "4 minutes"
+        },
+        {
+          "name": "generator",
+          "content": "Site Kit by Google 1.193.0"
+        },
+        {
+          "property": "fediverse:creator",
+          "name": "fediverse:creator",
+          "content": "kiwi@blog.anna.kiwi"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=270%2C270&quality=80&ssl=1"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://blog.anna.kiwi/blog/work-systems/bridging-vibe-coding-to-production-with-mcp/"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//secure.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//www.googletagmanager.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//widgets.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//s0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//0.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//1.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//2.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//i0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//c0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » Feed",
+          "href": "https://blog.anna.kiwi/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (JSON)",
+          "type": "application/json+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fwork-systems%2Fbridging-vibe-coding-to-production-with-mcp%2F"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (XML)",
+          "type": "text/xml+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fwork-systems%2Fbridging-vibe-coding-to-production-with-mcp%2F&format=xml"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "all-css-b844c1bc82ba4702182329bed6e7a02a",
+          "href": "https://blog.anna.kiwi/_jb_static/??f07dfbf6d6",
+          "type": "text/css",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "all-css-b844c1bc82ba4702182329bed6e7a02a",
+          "href": "https://blog.anna.kiwi/_jb_static/??f07dfbf6d6",
+          "type": "text/css",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "https://api.w.org/",
+          "href": "https://blog.anna.kiwi/wp-json/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "JSON",
+          "type": "application/json",
+          "href": "https://blog.anna.kiwi/wp-json/wp/v2/posts/110883"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "ActivityPub (JSON)",
+          "type": "application/activity+json",
+          "href": "https://blog.anna.kiwi/?p=110883"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=32%2C32&quality=80&ssl=1",
+          "sizes": "32x32"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=192%2C192&quality=80&ssl=1",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=180%2C180&quality=80&ssl=1"
+        }
+      ]
+    },
+    {
+      "key": "live-tag-mcp",
+      "source": "live",
+      "url": "https://blog.anna.kiwi/tag/mcp/",
+      "title": "MCP Archives - Anna McPhee",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json",
+            "class": "yoast-schema-graph"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "CollectionPage",
+                "@id": "https://anna.kiwi/tag/mcp/",
+                "url": "https://anna.kiwi/tag/mcp/",
+                "name": "MCP Archives - Anna McPhee",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://anna.kiwi/tag/mcp/#primaryimage"
+                },
+                "image": {
+                  "@id": "https://anna.kiwi/tag/mcp/#primaryimage"
+                },
+                "thumbnailUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/11/image-3-scaled.png?fit=2560%2C1260&quality=80&ssl=1",
+                "breadcrumb": {
+                  "@id": "https://anna.kiwi/tag/mcp/#breadcrumb"
+                },
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": "ImageObject",
+                "inLanguage": "en-AU",
+                "@id": "https://anna.kiwi/tag/mcp/#primaryimage",
+                "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/11/image-3-scaled.png?fit=2560%2C1260&quality=80&ssl=1",
+                "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/11/image-3-scaled.png?fit=2560%2C1260&quality=80&ssl=1",
+                "width": 2560,
+                "height": 1260
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://anna.kiwi/tag/mcp/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://anna.kiwi/anna-meanders-3/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "MCP"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://blog.anna.kiwi/#website",
+                "url": "https://blog.anna.kiwi/",
+                "name": "Anna McPhee",
+                "description": "Author of What Machines Can&#039;t Replace. Engineer, writer, and systems thinker.",
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "alternateName": "anna.kiwi",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://blog.anna.kiwi/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": [
+                  "Person",
+                  "Organization"
+                ],
+                "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a",
+                "name": "Anna McPhee",
+                "pronouns": "she/her",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "en-AU",
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "width": 900,
+                  "height": 900,
+                  "caption": "Anna McPhee"
+                },
+                "logo": {
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1"
+                },
+                "description": "Finding connections in code, words, and wildflowers",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:title",
+          "content": "MCP Archives - Anna McPhee"
+        },
+        {
+          "property": "og:url",
+          "content": "https://anna.kiwi/tag/mcp/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "og:image",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna.png?fit=1200%2C675&quality=80&ssl=1"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "675"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "generator",
+          "content": "Site Kit by Google 1.193.0"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=270%2C270&quality=80&ssl=1"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://anna.kiwi/tag/mcp/"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//secure.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//www.googletagmanager.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//widgets.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//s0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//0.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//1.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//2.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//i0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//c0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » Feed",
+          "href": "https://blog.anna.kiwi/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » MCP Tag Feed",
+          "href": "https://blog.anna.kiwi/tag/mcp/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "all-css-665d079e6c7d1954b3ff54783dcee34a",
+          "href": "https://blog.anna.kiwi/_jb_static/??f00173b81d",
+          "type": "text/css",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "rel": "https://api.w.org/",
+          "href": "https://blog.anna.kiwi/wp-json/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "JSON",
+          "type": "application/json",
+          "href": "https://blog.anna.kiwi/wp-json/wp/v2/tags/77"
+        },
+        {
+          "element": "link",
+          "rel": "modulepreload",
+          "href": "https://blog.anna.kiwi/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9",
+          "id": "@wordpress/interactivity-js-modulepreload",
+          "fetchpriority": "low"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "ActivityPub (JSON)",
+          "type": "application/activity+json",
+          "href": "https://blog.anna.kiwi/?term_id=77"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=32%2C32&quality=80&ssl=1",
+          "sizes": "32x32"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=192%2C192&quality=80&ssl=1",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=180%2C180&quality=80&ssl=1"
+        }
+      ]
+    },
+    {
+      "key": "live-anna",
+      "source": "live",
+      "url": "https://anna.kiwi/",
+      "title": "Anna McPhee — Author of What Machines Can't Replace",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Person",
+                "@id": "https://anna.kiwi/#anna",
+                "name": "Anna McPhee",
+                "givenName": "Anna",
+                "familyName": "McPhee",
+                "url": "https://anna.kiwi/",
+                "image": "https://anna.kiwi/anna-mcphee.png",
+                "jobTitle": "Author, Software Engineer, Creative Technologist",
+                "description": "Anna McPhee is an author, software engineer, and creative technologist. Her book 'What Machines Can't Replace: Why AI Makes Us More Human' was published August 2026.",
+                "worksFor": {
+                  "@type": "Organization",
+                  "name": "Automattic",
+                  "url": "https://automattic.com/",
+                  "sameAs": "https://www.wikidata.org/entity/Q2872634"
+                },
+                "knowsAbout": [
+                  "Artificial Intelligence",
+                  "Software Engineering",
+                  "Creative Technology",
+                  "AI Ethics",
+                  "Human-Centred Technology"
+                ],
+                "memberOf": [
+                  {
+                    "@type": "Organization",
+                    "name": "Australian Computer Society",
+                    "url": "https://www.acs.org.au/"
+                  },
+                  {
+                    "@type": "Organization",
+                    "name": "Australian Society of Authors",
+                    "url": "https://www.asauthors.org.au/"
+                  },
+                  {
+                    "@type": "Organization",
+                    "name": "New Zealand Society of Authors",
+                    "url": "https://authors.org.nz/"
+                  }
+                ],
+                "sameAs": [
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://www.wikidata.org/entity/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ]
+              },
+              {
+                "@type": "Book",
+                "@id": "https://whatmachinescantreplace.com/#book",
+                "name": "What Machines Can't Replace: Why AI Makes Us More Human",
+                "url": "https://whatmachinescantreplace.com/",
+                "author": {
+                  "@id": "https://anna.kiwi/#anna"
+                },
+                "datePublished": "2026-08",
+                "inLanguage": "en",
+                "bookFormat": "https://schema.org/EBook",
+                "abstract": "What humans bring to creative work in an age of AI — and why the more capable machines become, the more fiercely people want the things machines can't do."
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://anna.kiwi/#site",
+                "url": "https://anna.kiwi/",
+                "name": "Anna McPhee",
+                "publisher": {
+                  "@id": "https://anna.kiwi/#anna"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1.0"
+        },
+        {
+          "name": "author",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "description",
+          "content": "Anna McPhee — author, software engineer, and creative technologist. Author of 'What Machines Can't Replace: Why AI Makes Us More Human' (August 2026)."
+        },
+        {
+          "name": "theme-color",
+          "content": "#4a6741",
+          "media": "(prefers-color-scheme: light)"
+        },
+        {
+          "name": "theme-color",
+          "content": "#1a1f2e",
+          "media": "(prefers-color-scheme: dark)"
+        },
+        {
+          "property": "og:type",
+          "content": "profile"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "og:title",
+          "content": "Anna McPhee — Author of What Machines Can't Replace"
+        },
+        {
+          "property": "og:description",
+          "content": "Author, software engineer, and creative technologist. Author of 'What Machines Can't Replace: Why AI Makes Us More Human' (August 2026)."
+        },
+        {
+          "property": "og:url",
+          "content": "https://anna.kiwi/"
+        },
+        {
+          "property": "og:image",
+          "content": "https://anna.kiwi/anna-mcphee.png"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Portrait of Anna McPhee"
+        },
+        {
+          "property": "profile:first_name",
+          "content": "Anna"
+        },
+        {
+          "property": "profile:last_name",
+          "content": "McPhee"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Anna McPhee — Author of What Machines Can't Replace"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Author, software engineer, and creative technologist. Author of 'What Machines Can't Replace: Why AI Makes Us More Human' (August 2026)."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://anna.kiwi/anna-mcphee.png"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "any"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "type": "image/png",
+          "href": "/favicon.png",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png"
+        },
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://anna.kiwi/"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "https://fonts.googleapis.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "https://fonts.gstatic.com",
+          "crossorigin": null
+        },
+        {
+          "element": "link",
+          "rel": "preload",
+          "as": "style",
+          "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500&display=swap"
+        },
+        {
+          "element": "link",
+          "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500&display=swap",
+          "rel": "stylesheet"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "crossorigin": null,
+          "href": "/assets/index-pgNWGD37.css"
+        }
+      ]
+    },
+    {
+      "key": "live-wmcr",
+      "source": "live",
+      "url": "https://whatmachinescantreplace.com/",
+      "title": "What Machines Can't Replace: A Book About AI and Human Creativity | Anna McPhee",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Book",
+                "@id": "https://whatmachinescantreplace.com/#book",
+                "name": "What Machines Can't Replace",
+                "alternateName": "What Machines Can't Replace: Why AI Makes Us More Human",
+                "author": {
+                  "@id": "#author"
+                },
+                "description": "The moment AI began generating art and stories, humans began valuing imperfection, effort, and slowness more than ever.\n\nWe're handwriting letters. Choosing bread that took three days. Celebrating flaws. We're not resisting AI, we're discovering what machines can't touch.\n\nWhat Machines Can't Replace reveals the paradox at the heart of our AI future: the more abundant machine-made content becomes, the more precious human creativity feels. Drawing on neuroscience, craft traditions, and real workflows from developers, writers, and artists, this book shows how AI becomes a mirror, reflecting what truly matters about being human.\n\nYou'll discover: Why effort creates meaning (and what neuroscience reveals about earned-ness). The \"irreplaceability layer\": taste, voice, soul, and story. Practical frameworks for using AI without losing yourself. Tiny experiments to rediscover slowness, texture, and embodied creativity. How AI helps us see what we value by showing us what we don't want.\n\nFor creators, developers, writers, and anyone navigating work in an AI-saturated world, this is your guide to what stays irreplaceable.",
+                "inLanguage": "en",
+                "genre": [
+                  "Technology",
+                  "Creativity",
+                  "Self-Help"
+                ],
+                "url": "https://whatmachinescantreplace.com/",
+                "image": "https://whatmachinescantreplace.com/covers/cover-option-9-3d.png",
+                "datePublished": "2026",
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "E. E. Press",
+                  "sameAs": [
+                    "https://openlibrary.org/publishers/E._E._Press",
+                    "https://wikidata.org/wiki/Q139793835"
+                  ]
+                },
+                "workExample": [
+                  {
+                    "@type": "Book",
+                    "bookFormat": "https://schema.org/Hardcover",
+                    "inLanguage": "en",
+                    "isbn": "978-1-7645848-2-1",
+                    "sameAs": "https://wikidata.org/wiki/Q139793674"
+                  },
+                  {
+                    "@type": "Book",
+                    "bookFormat": "https://schema.org/Paperback",
+                    "inLanguage": "en",
+                    "isbn": "978-1-7645848-1-4",
+                    "sameAs": "https://wikidata.org/wiki/Q139793736"
+                  },
+                  {
+                    "@type": "Book",
+                    "bookFormat": "https://schema.org/EBook",
+                    "inLanguage": "en",
+                    "isbn": "978-1-7645848-0-7",
+                    "sameAs": [
+                      "https://wikidata.org/wiki/Q139793772",
+                      "https://books.apple.com/us/book/id6769282034",
+                      "https://goodreads.com/book/show/252137450-what-machines-can-t-replace",
+                      "https://amazon.com/dp/B0H1H2WQQV",
+                      "https://amazon.com.au/dp/B0H1H2WQQV",
+                      "https://play.google.com/store/books/details?id=_kbaEQAAQBAJ"
+                    ]
+                  }
+                ],
+                "sameAs": [
+                  "https://goodreads.com/book/show/252448134-what-machines-can-t-replace",
+                  "https://app.thestorygraph.com/books/46047494-e5f2-4a36-a40e-197748c8a5a5",
+                  "https://amazon.com/dp/B0H1H2WQQV",
+                  "https://amazon.com.au/dp/B0H1H2WQQV",
+                  "https://play.google.com/store/books/details?id=_kbaEQAAQBAJ",
+                  "https://books.google.com.au/books/about?id=_kbaEQAAQBAJ",
+                  "https://openlibrary.org/works/OL45429525W/What_Machines_Can't_Replace",
+                  "https://openlibrary.org/books/OL61902261M/What_Machines_Can't_Replace_Why_AI_Makes_Us_More_Human",
+                  "https://wikidata.org/wiki/Q139792506",
+                  "https://kobo.com/au/en/ebook/what-machines-can-t-replace",
+                  "https://barnesandnoble.com/w/x/x?ean=2940196916915",
+                  "https://bookshop.org/book/9781764584807",
+                  "https://smashwords.com/books/view/2031660"
+                ]
+              },
+              {
+                "@type": "Person",
+                "@id": "#author",
+                "name": "Anna McPhee",
+                "url": "https://anna.kiwi",
+                "description": "Fullstack developer with 20+ years experience, conference speaker on emerging agentic technologies, and AI blogger.",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ]
+              },
+              {
+                "@type": "WebPage",
+                "name": "What Machines Can't Replace — Anna McPhee",
+                "url": "https://whatmachinescantreplace.com/",
+                "description": "AI can write this page. It can't write this book. A field guide for creators who use AI to become more themselves.",
+                "speakable": {
+                  "@type": "SpeakableSpecification",
+                  "cssSelector": [
+                    ".faq__answer"
+                  ]
+                }
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What is What Machines Can't Replace about?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "It explores why AI is making human qualities like imperfection, struggle, and creativity more valuable in an age of machine-generated everything."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Who is this book for?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Creators, developers, writers, and anyone who works with AI and wants to understand what makes their own work irreplaceable."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is the book available?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "It's out now, as of August 13, 2026 — available from Amazon, Bookshop.org, Kobo, Barnes & Noble, and other major retailers."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Who is Anna McPhee?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "A fullstack developer with over 20 years of experience, conference speaker on agentic AI, and blogger who works at the edge of what machines can and can't do."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is this an anti-AI book?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. It's a book about using AI as a mirror to understand what human creativity actually is, and becoming more yourself with it."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I read a sample first?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes — sign up with your email at /read and you'll get a free chapter from the book delivered straight to your inbox."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I stay in the loop?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Enter your email in the signup form on this page. You'll get a free chapter, behind-the-scenes updates, and nothing else."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "description",
+          "content": "The #1 Amazon bestseller and #1 new release in Creativity. A field guide for creators who use AI to become more themselves."
+        },
+        {
+          "name": "facebook-domain-verification",
+          "content": "wtcd4ybd91nnwdvimmixadpxq1i1sn"
+        },
+        {
+          "property": "og:type",
+          "content": "book"
+        },
+        {
+          "property": "og:title",
+          "content": "What Machines Can't Replace — Anna McPhee"
+        },
+        {
+          "property": "og:description",
+          "content": "The #1 Amazon bestseller and #1 new release in Creativity. A field guide for creators who use AI to become more themselves."
+        },
+        {
+          "property": "og:image",
+          "content": "/covers/cover-option-9-3d.png"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Cover of 'What Machines Can't Replace' by Anna McPhee"
+        },
+        {
+          "property": "og:url",
+          "content": "https://whatmachinescantreplace.com/"
+        },
+        {
+          "property": "book:release_date",
+          "content": "2026"
+        },
+        {
+          "property": "book:author",
+          "content": "https://anna.kiwi"
+        },
+        {
+          "property": "book:isbn",
+          "content": "978-1-7645848-0-7"
+        },
+        {
+          "property": "og:site_name",
+          "content": "What Machines Can't Replace"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "What Machines Can't Replace — Anna McPhee"
+        },
+        {
+          "name": "twitter:description",
+          "content": "The #1 Amazon bestseller and #1 new release in Creativity. A field guide for creators who use AI to become more themselves."
+        },
+        {
+          "name": "twitter:image",
+          "content": "/covers/cover-option-9-3d.png"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Cover of 'What Machines Can't Replace' by Anna McPhee"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://whatmachinescantreplace.com/"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "https://fonts.googleapis.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "https://fonts.gstatic.com",
+          "crossorigin": null
+        },
+        {
+          "element": "link",
+          "href": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap",
+          "rel": "stylesheet"
+        },
+        {
+          "element": "link",
+          "rel": "preload",
+          "href": "/covers/cover-option-9-3d.webp",
+          "as": "image",
+          "type": "image/webp"
+        },
+        {
+          "element": "link",
+          "rel": "preload",
+          "href": "/fonts/playfair-display-v30-latin-700.woff2",
+          "as": "font",
+          "type": "font/woff2",
+          "crossorigin": null
+        },
+        {
+          "element": "link",
+          "rel": "preload",
+          "href": "/fonts/pt-serif-v19-latin-regular.woff2",
+          "as": "font",
+          "type": "font/woff2",
+          "crossorigin": null
+        }
+      ]
+    },
+    {
+      "key": "wb-home",
+      "source": "wayback",
+      "url": "https://web.archive.org/web/20261203004250/https://blog.anna.kiwi/",
+      "title": "Home",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json",
+            "class": "yoast-schema-graph"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "WebPage",
+                "@id": "https://anna.kiwi/anna-meanders-3/",
+                "url": "https://anna.kiwi/anna-meanders-3/",
+                "name": "Home",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/#website"
+                },
+                "about": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "datePublished": "2021-08-21T04:48:20+00:00",
+                "dateModified": "2026-11-08T00:23:40+00:00",
+                "description": "The tales of Anna, a Kiwi Adventurer, blogger & nomad. Sharing stories of travel, food, culture, & kindness from 8 years on the road.",
+                "breadcrumb": {
+                  "@id": "https://anna.kiwi/anna-meanders-3/#breadcrumb"
+                },
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://anna.kiwi/anna-meanders-3/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://anna.kiwi/anna-meanders-3/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://blog.anna.kiwi/#website",
+                "url": "https://blog.anna.kiwi/",
+                "name": "Anna McPhee",
+                "description": "Author of What Machines Can&#039;t Replace. Engineer, writer, and systems thinker.",
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "alternateName": "anna.kiwi",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://blog.anna.kiwi/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": [
+                  "Person",
+                  "Organization"
+                ],
+                "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a",
+                "name": "Anna McPhee",
+                "pronouns": "she/her",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "en-AU",
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "width": 900,
+                  "height": 900,
+                  "caption": "Anna McPhee"
+                },
+                "logo": {
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1"
+                },
+                "description": "Finding connections in code, words, and wildflowers",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "name": "description",
+          "content": "The tales of Anna, a Kiwi Adventurer, blogger & nomad. Sharing stories of travel, food, culture, & kindness from 8 years on the road."
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:type",
+          "content": "website"
+        },
+        {
+          "property": "og:title",
+          "content": "Home"
+        },
+        {
+          "property": "og:description",
+          "content": "The tales of Anna, a Kiwi Adventurer, blogger & nomad. Sharing stories of travel, food, culture, & kindness from 8 years on the road."
+        },
+        {
+          "property": "og:url",
+          "content": "https://anna.kiwi/anna-meanders-3/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-11-08T00:23:40+00:00"
+        },
+        {
+          "property": "og:image",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna.png?fit=1200%2C675&quality=80&ssl=1"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "675"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "generator",
+          "content": "Site Kit by Google 1.193.0"
+        },
+        {
+          "property": "fediverse:creator",
+          "name": "fediverse:creator",
+          "content": "kiwi@blog.anna.kiwi"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=270%2C270&quality=80&ssl=1"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://anna.kiwi/anna-meanders-3/"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//secure.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//www.googletagmanager.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//widgets.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//s0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//0.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//1.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//2.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//i0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//c0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » Feed",
+          "href": "https://blog.anna.kiwi/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (JSON)",
+          "type": "application/json+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2F"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (XML)",
+          "type": "text/xml+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2F&format=xml"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "all-css-a8f65e1c7f595961f4253e2f5ab4e63d",
+          "href": "https://blog.anna.kiwi/_jb_static/??8daf39f538",
+          "type": "text/css",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "all-css-a8f65e1c7f595961f4253e2f5ab4e63d",
+          "href": "https://blog.anna.kiwi/_jb_static/??8daf39f538",
+          "type": "text/css",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "https://api.w.org/",
+          "href": "https://blog.anna.kiwi/wp-json/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "JSON",
+          "type": "application/json",
+          "href": "https://blog.anna.kiwi/wp-json/wp/v2/pages/86592"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=32%2C32&quality=80&ssl=1",
+          "sizes": "32x32"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=192%2C192&quality=80&ssl=1",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=180%2C180&quality=80&ssl=1"
+        }
+      ]
+    },
+    {
+      "key": "wb-anna",
+      "source": "wayback",
+      "url": "https://web.archive.org/web/20261203012101/https://anna.kiwi/",
+      "title": "Anna McPhee — Author of What Machines Can't Replace",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Person",
+                "@id": "https://anna.kiwi/#anna",
+                "name": "Anna McPhee",
+                "givenName": "Anna",
+                "familyName": "McPhee",
+                "url": "https://anna.kiwi/",
+                "image": "https://anna.kiwi/anna-mcphee.png",
+                "jobTitle": "Author, Software Engineer, Creative Technologist",
+                "description": "Anna McPhee is an author, software engineer, and creative technologist. Her book 'What Machines Can't Replace: Why AI Makes Us More Human' was published August 2026.",
+                "worksFor": {
+                  "@type": "Organization",
+                  "name": "Automattic",
+                  "url": "https://automattic.com/",
+                  "sameAs": "https://www.wikidata.org/entity/Q2872634"
+                },
+                "knowsAbout": [
+                  "Artificial Intelligence",
+                  "Software Engineering",
+                  "Creative Technology",
+                  "AI Ethics",
+                  "Human-Centred Technology"
+                ],
+                "memberOf": [
+                  {
+                    "@type": "Organization",
+                    "name": "Australian Computer Society",
+                    "url": "https://www.acs.org.au/"
+                  },
+                  {
+                    "@type": "Organization",
+                    "name": "Australian Society of Authors",
+                    "url": "https://www.asauthors.org.au/"
+                  },
+                  {
+                    "@type": "Organization",
+                    "name": "New Zealand Society of Authors",
+                    "url": "https://authors.org.nz/"
+                  }
+                ],
+                "sameAs": [
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://www.wikidata.org/entity/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ]
+              },
+              {
+                "@type": "Book",
+                "@id": "https://whatmachinescantreplace.com/#book",
+                "name": "What Machines Can't Replace: Why AI Makes Us More Human",
+                "url": "https://whatmachinescantreplace.com/",
+                "author": {
+                  "@id": "https://anna.kiwi/#anna"
+                },
+                "datePublished": "2026-08",
+                "inLanguage": "en",
+                "bookFormat": "https://schema.org/EBook",
+                "abstract": "What humans bring to creative work in an age of AI — and why the more capable machines become, the more fiercely people want the things machines can't do."
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://anna.kiwi/#site",
+                "url": "https://anna.kiwi/",
+                "name": "Anna McPhee",
+                "publisher": {
+                  "@id": "https://anna.kiwi/#anna"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1.0"
+        },
+        {
+          "name": "author",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "description",
+          "content": "Anna McPhee — author, software engineer, and creative technologist. Author of 'What Machines Can't Replace: Why AI Makes Us More Human' (August 2026)."
+        },
+        {
+          "name": "theme-color",
+          "content": "#4a6741",
+          "media": "(prefers-color-scheme: light)"
+        },
+        {
+          "name": "theme-color",
+          "content": "#1a1f2e",
+          "media": "(prefers-color-scheme: dark)"
+        },
+        {
+          "property": "og:type",
+          "content": "profile"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "og:title",
+          "content": "Anna McPhee — Author of What Machines Can't Replace"
+        },
+        {
+          "property": "og:description",
+          "content": "Author, software engineer, and creative technologist. Author of 'What Machines Can't Replace: Why AI Makes Us More Human' (August 2026)."
+        },
+        {
+          "property": "og:url",
+          "content": "https://anna.kiwi/"
+        },
+        {
+          "property": "og:image",
+          "content": "https://anna.kiwi/anna-mcphee.png"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Portrait of Anna McPhee"
+        },
+        {
+          "property": "profile:first_name",
+          "content": "Anna"
+        },
+        {
+          "property": "profile:last_name",
+          "content": "McPhee"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "Anna McPhee — Author of What Machines Can't Replace"
+        },
+        {
+          "name": "twitter:description",
+          "content": "Author, software engineer, and creative technologist. Author of 'What Machines Can't Replace: Why AI Makes Us More Human' (August 2026)."
+        },
+        {
+          "name": "twitter:image",
+          "content": "https://anna.kiwi/anna-mcphee.png"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "/favicon.ico",
+          "sizes": "any"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "type": "image/png",
+          "href": "/favicon.png",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "/apple-touch-icon.png"
+        },
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://anna.kiwi/"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "https://fonts.googleapis.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "https://fonts.gstatic.com",
+          "crossorigin": null
+        },
+        {
+          "element": "link",
+          "rel": "preload",
+          "as": "style",
+          "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500&display=swap"
+        },
+        {
+          "element": "link",
+          "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500&display=swap",
+          "rel": "stylesheet"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "crossorigin": null,
+          "href": "/assets/index-pgNWGD37.css"
+        }
+      ]
+    },
+    {
+      "key": "wb-wmcr",
+      "source": "wayback",
+      "url": "https://web.archive.org/web/20261203012202/https://whatmachinescantreplace.com/",
+      "title": "What Machines Can't Replace — Anna McPhee",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Book",
+                "@id": "https://whatmachinescantreplace.com/#book",
+                "name": "What Machines Can't Replace",
+                "alternateName": "What Machines Can't Replace: Why AI Makes Us More Human",
+                "author": {
+                  "@id": "#author"
+                },
+                "description": "The moment AI began generating art and stories, humans began valuing imperfection, effort, and slowness more than ever.\n\nWe're handwriting letters. Choosing bread that took three days. Celebrating flaws. We're not resisting AI, we're discovering what machines can't touch.\n\nWhat Machines Can't Replace reveals the paradox at the heart of our AI future: the more abundant machine-made content becomes, the more precious human creativity feels. Drawing on neuroscience, craft traditions, and real workflows from developers, writers, and artists, this book shows how AI becomes a mirror, reflecting what truly matters about being human.\n\nYou'll discover: Why effort creates meaning (and what neuroscience reveals about earned-ness). The \"irreplaceability layer\": taste, voice, soul, and story. Practical frameworks for using AI without losing yourself. Tiny experiments to rediscover slowness, texture, and embodied creativity. How AI helps us see what we value by showing us what we don't want.\n\nFor creators, developers, writers, and anyone navigating work in an AI-saturated world, this is your guide to what stays irreplaceable.",
+                "inLanguage": "en",
+                "genre": [
+                  "Technology",
+                  "Creativity",
+                  "Self-Help"
+                ],
+                "url": "https://whatmachinescantreplace.com/",
+                "image": "https://whatmachinescantreplace.com/covers/cover-option-9-3d.png",
+                "datePublished": "2026",
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "E. E. Press",
+                  "sameAs": [
+                    "https://openlibrary.org/publishers/E._E._Press",
+                    "https://wikidata.org/wiki/Q139793835"
+                  ]
+                },
+                "workExample": [
+                  {
+                    "@type": "Book",
+                    "bookFormat": "https://schema.org/Hardcover",
+                    "inLanguage": "en",
+                    "isbn": "978-1-7645848-2-1",
+                    "sameAs": "https://wikidata.org/wiki/Q139793674"
+                  },
+                  {
+                    "@type": "Book",
+                    "bookFormat": "https://schema.org/Paperback",
+                    "inLanguage": "en",
+                    "isbn": "978-1-7645848-1-4",
+                    "sameAs": "https://wikidata.org/wiki/Q139793736"
+                  },
+                  {
+                    "@type": "Book",
+                    "bookFormat": "https://schema.org/EBook",
+                    "inLanguage": "en",
+                    "isbn": "978-1-7645848-0-7",
+                    "sameAs": [
+                      "https://wikidata.org/wiki/Q139793772",
+                      "https://books.apple.com/us/book/id6769282034",
+                      "https://goodreads.com/book/show/252137450-what-machines-can-t-replace",
+                      "https://amazon.com/dp/B0H1H2WQQV",
+                      "https://amazon.com.au/dp/B0H1H2WQQV",
+                      "https://play.google.com/store/books/details?id=_kbaEQAAQBAJ"
+                    ]
+                  }
+                ],
+                "sameAs": [
+                  "https://goodreads.com/book/show/252448134-what-machines-can-t-replace",
+                  "https://app.thestorygraph.com/books/46047494-e5f2-4a36-a40e-197748c8a5a5",
+                  "https://amazon.com/dp/B0H1H2WQQV",
+                  "https://amazon.com.au/dp/B0H1H2WQQV",
+                  "https://play.google.com/store/books/details?id=_kbaEQAAQBAJ",
+                  "https://books.google.com.au/books/about?id=_kbaEQAAQBAJ",
+                  "https://openlibrary.org/works/OL45429525W/What_Machines_Can't_Replace",
+                  "https://openlibrary.org/books/OL61902261M/What_Machines_Can't_Replace_Why_AI_Makes_Us_More_Human",
+                  "https://wikidata.org/wiki/Q139792506",
+                  "https://kobo.com/au/en/ebook/what-machines-can-t-replace",
+                  "https://barnesandnoble.com/w/x/x?ean=2940196916915",
+                  "https://bookshop.org/book/9781764584807",
+                  "https://smashwords.com/books/view/2031660"
+                ]
+              },
+              {
+                "@type": "Person",
+                "@id": "#author",
+                "name": "Anna McPhee",
+                "url": "https://anna.kiwi",
+                "description": "Fullstack developer with 20+ years experience, conference speaker on emerging agentic technologies, and AI blogger.",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ]
+              },
+              {
+                "@type": "WebPage",
+                "name": "What Machines Can't Replace — Anna McPhee",
+                "url": "https://whatmachinescantreplace.com/",
+                "description": "AI can write this page. It can't write this book. A field guide for creators who use AI to become more themselves.",
+                "speakable": {
+                  "@type": "SpeakableSpecification",
+                  "cssSelector": [
+                    ".faq__answer"
+                  ]
+                }
+              },
+              {
+                "@type": "FAQPage",
+                "mainEntity": [
+                  {
+                    "@type": "Question",
+                    "name": "What is What Machines Can't Replace about?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "It explores why AI is making human qualities like imperfection, struggle, and creativity more valuable in an age of machine-generated everything."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Who is this book for?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Creators, developers, writers, and anyone who works with AI and wants to understand what makes their own work irreplaceable."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is the book available?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "It's out now, as of August 13, 2026 — available from Amazon, Bookshop.org, Kobo, Barnes & Noble, and other major retailers."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Who is Anna McPhee?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "A fullstack developer with over 20 years of experience, conference speaker on agentic AI, and blogger who works at the edge of what machines can and can't do."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Is this an anti-AI book?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "No. It's a book about using AI as a mirror to understand what human creativity actually is, and becoming more yourself with it."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "Can I read a sample first?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Yes — sign up with your email at /read and you'll get a free chapter from the book delivered straight to your inbox."
+                    }
+                  },
+                  {
+                    "@type": "Question",
+                    "name": "How do I stay in the loop?",
+                    "acceptedAnswer": {
+                      "@type": "Answer",
+                      "text": "Enter your email in the signup form on this page. You'll get a free chapter, behind-the-scenes updates, and nothing else."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "utf-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "description",
+          "content": "The #1 Amazon bestseller and #1 new release in Creativity. A field guide for creators who use AI to become more themselves."
+        },
+        {
+          "name": "facebook-domain-verification",
+          "content": "wtcd4ybd91nnwdvimmixadpxq1i1sn"
+        },
+        {
+          "property": "og:type",
+          "content": "book"
+        },
+        {
+          "property": "og:title",
+          "content": "What Machines Can't Replace — Anna McPhee"
+        },
+        {
+          "property": "og:description",
+          "content": "The #1 Amazon bestseller and #1 new release in Creativity. A field guide for creators who use AI to become more themselves."
+        },
+        {
+          "property": "og:image",
+          "content": "/covers/cover-option-9-3d.png"
+        },
+        {
+          "property": "og:image:alt",
+          "content": "Cover of 'What Machines Can't Replace' by Anna McPhee"
+        },
+        {
+          "property": "og:url",
+          "content": "https://whatmachinescantreplace.com/"
+        },
+        {
+          "property": "book:release_date",
+          "content": "2026"
+        },
+        {
+          "property": "book:author",
+          "content": "https://anna.kiwi"
+        },
+        {
+          "property": "book:isbn",
+          "content": "978-1-7645848-0-7"
+        },
+        {
+          "property": "og:site_name",
+          "content": "What Machines Can't Replace"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:title",
+          "content": "What Machines Can't Replace — Anna McPhee"
+        },
+        {
+          "name": "twitter:description",
+          "content": "The #1 Amazon bestseller and #1 new release in Creativity. A field guide for creators who use AI to become more themselves."
+        },
+        {
+          "name": "twitter:image",
+          "content": "/covers/cover-option-9-3d.png"
+        },
+        {
+          "name": "twitter:image:alt",
+          "content": "Cover of 'What Machines Can't Replace' by Anna McPhee"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://whatmachinescantreplace.com/"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "https://fonts.googleapis.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "https://fonts.gstatic.com",
+          "crossorigin": null
+        },
+        {
+          "element": "link",
+          "href": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap",
+          "rel": "stylesheet"
+        },
+        {
+          "element": "link",
+          "rel": "preload",
+          "href": "/covers/cover-option-9-3d.webp",
+          "as": "image",
+          "type": "image/webp"
+        },
+        {
+          "element": "link",
+          "rel": "preload",
+          "href": "/fonts/playfair-display-v30-latin-700.woff2",
+          "as": "font",
+          "type": "font/woff2",
+          "crossorigin": null
+        },
+        {
+          "element": "link",
+          "rel": "preload",
+          "href": "/fonts/pt-serif-v19-latin-regular.woff2",
+          "as": "font",
+          "type": "font/woff2",
+          "crossorigin": null
+        }
+      ]
+    },
+    {
+      "key": "wb-book-post",
+      "source": "wayback",
+      "url": "https://web.archive.org/web/20261203012221/https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/",
+      "title": "My book has a publish date (And I need your help.) by Anna McPhee",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json",
+            "class": "yoast-schema-graph"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#article",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+                },
+                "author": {
+                  "name": "Anna McPhee",
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "headline": "My book has a publish date (And I need your help.)",
+                "datePublished": "2026-05-18T11:10:58+00:00",
+                "dateModified": "2026-05-18T11:17:45+00:00",
+                "mainEntityOfPage": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+                },
+                "wordCount": 648,
+                "commentCount": 0,
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "image": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#primaryimage"
+                },
+                "thumbnailUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png?fit=1428%2C1018&quality=80&ssl=1",
+                "articleSection": [
+                  "Blog",
+                  "Making &amp; Growing"
+                ],
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "CommentAction",
+                    "name": "Comment",
+                    "target": [
+                      "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#respond"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/",
+                "url": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/",
+                "name": "My book has a publish date (And I need your help.) by Anna McPhee",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#primaryimage"
+                },
+                "image": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#primaryimage"
+                },
+                "thumbnailUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png?fit=1428%2C1018&quality=80&ssl=1",
+                "datePublished": "2026-05-18T11:10:58+00:00",
+                "dateModified": "2026-05-18T11:17:45+00:00",
+                "breadcrumb": {
+                  "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#breadcrumb"
+                },
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "ImageObject",
+                "inLanguage": "en-AU",
+                "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#primaryimage",
+                "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png?fit=1428%2C1018&quality=80&ssl=1",
+                "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png?fit=1428%2C1018&quality=80&ssl=1",
+                "width": 1428,
+                "height": 1018
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://anna.kiwi/anna-meanders-3/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/category/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "My book has a publish date (And I need your help.)"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://blog.anna.kiwi/#website",
+                "url": "https://blog.anna.kiwi/",
+                "name": "Anna McPhee",
+                "description": "Author of What Machines Can&#039;t Replace. Engineer, writer, and systems thinker.",
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "alternateName": "anna.kiwi",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://blog.anna.kiwi/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": [
+                  "Person",
+                  "Organization"
+                ],
+                "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a",
+                "name": "Anna McPhee",
+                "pronouns": "she/her",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "en-AU",
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "width": 900,
+                  "height": 900,
+                  "caption": "Anna McPhee"
+                },
+                "logo": {
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1"
+                },
+                "description": "Finding connections in code, words, and wildflowers",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ],
+                "url": "https://blog.anna.kiwi/author/kiwi/"
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:title",
+          "content": "My book has a publish date (And I need your help.) by Anna McPhee"
+        },
+        {
+          "property": "og:description",
+          "content": "What Machines Can't Replace is coming in August 2026. Pre-orders are open, and I'm looking for ARC readers, blurbs, and a long-shot foreword."
+        },
+        {
+          "property": "og:url",
+          "content": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:author",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2026-05-18T11:10:58+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2026-05-18T11:17:45+00:00"
+        },
+        {
+          "property": "og:image",
+          "content": "https://blog.anna.kiwi/wp-content/uploads/2026/05/Image-18-5-2026-at-8.04-PM.png"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1428"
+        },
+        {
+          "property": "og:image:height",
+          "content": "1018"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "name": "author",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:label1",
+          "content": "Written by"
+        },
+        {
+          "name": "twitter:data1",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        },
+        {
+          "name": "twitter:data2",
+          "content": "3 minutes"
+        },
+        {
+          "name": "generator",
+          "content": "Site Kit by Google 1.193.0"
+        },
+        {
+          "property": "fediverse:creator",
+          "name": "fediverse:creator",
+          "content": "kiwi@blog.anna.kiwi"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=270%2C270&quality=80&ssl=1"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://blog.anna.kiwi/blog/my-book-has-a-publish-date-and-i-need-your-help/"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//secure.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//www.googletagmanager.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//widgets.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//s0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//0.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//1.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//2.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//i0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//c0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » Feed",
+          "href": "https://blog.anna.kiwi/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (JSON)",
+          "type": "application/json+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fmy-book-has-a-publish-date-and-i-need-your-help%2F"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (XML)",
+          "type": "text/xml+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fmy-book-has-a-publish-date-and-i-need-your-help%2F&format=xml"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "all-css-b844c1bc82ba4702182329bed6e7a02a",
+          "href": "https://blog.anna.kiwi/_jb_static/??f07dfbf6d6",
+          "type": "text/css",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "all-css-b844c1bc82ba4702182329bed6e7a02a",
+          "href": "https://blog.anna.kiwi/_jb_static/??f07dfbf6d6",
+          "type": "text/css",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "grunion.css-css",
+          "href": "https://blog.anna.kiwi/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/../dist/contact-form/css/grunion.css?ver=16.5-a.7",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "grunion.css-css",
+          "href": "https://blog.anna.kiwi/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/../dist/contact-form/css/grunion.css?ver=16.5-a.7",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "jetpack-forms-layout-css",
+          "href": "https://blog.anna.kiwi/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/../dist/contact-form/css/jetpack-forms-layout.css?ver=16.5-a.7",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "jetpack-forms-layout-css",
+          "href": "https://blog.anna.kiwi/wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-forms/src/../dist/contact-form/css/jetpack-forms-layout.css?ver=16.5-a.7",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "https://api.w.org/",
+          "href": "https://blog.anna.kiwi/wp-json/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "JSON",
+          "type": "application/json",
+          "href": "https://blog.anna.kiwi/wp-json/wp/v2/posts/114187"
+        },
+        {
+          "element": "link",
+          "rel": "modulepreload",
+          "href": "https://blog.anna.kiwi/wp-includes/js/dist/script-modules/interactivity/index.min.js?ver=6a43cba92ed701f32cd9",
+          "id": "@wordpress/interactivity-js-modulepreload",
+          "data-wp-fetchpriority": "low"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "ActivityPub (JSON)",
+          "type": "application/activity+json",
+          "href": "https://blog.anna.kiwi/?p=114187"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=32%2C32&quality=80&ssl=1",
+          "sizes": "32x32"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=192%2C192&quality=80&ssl=1",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=180%2C180&quality=80&ssl=1"
+        }
+      ]
+    },
+    {
+      "key": "wb-oaxaca",
+      "source": "wayback",
+      "url": "https://web.archive.org/web/20261203012243/https://blog.anna.kiwi/blog/places-people/oaxaca-market-guide/",
+      "title": "Oaxaca guide: how to shop for produce at the market",
+      "jsonld": [
+        {
+          "attributes": {
+            "type": "application/ld+json",
+            "class": "yoast-schema-graph"
+          },
+          "data": {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Article",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#article",
+                "isPartOf": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+                },
+                "author": {
+                  "name": "Anna McPhee",
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "headline": "Oaxaca guide: how to shop for produce at the market",
+                "datePublished": "2022-02-21T03:52:19+00:00",
+                "dateModified": "2025-08-06T12:13:11+00:00",
+                "mainEntityOfPage": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+                },
+                "wordCount": 1137,
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "image": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#primaryimage"
+                },
+                "thumbnailUrl": "",
+                "keywords": [
+                  "Food",
+                  "Guides",
+                  "Mexico",
+                  "Oaxaca"
+                ],
+                "articleSection": [
+                  "Places &amp; People"
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": "WebPage",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/",
+                "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/",
+                "name": "Oaxaca guide: how to shop for produce at the market",
+                "isPartOf": {
+                  "@id": "https://blog.anna.kiwi/#website"
+                },
+                "primaryImageOfPage": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#primaryimage"
+                },
+                "image": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#primaryimage"
+                },
+                "thumbnailUrl": "",
+                "datePublished": "2022-02-21T03:52:19+00:00",
+                "dateModified": "2025-08-06T12:13:11+00:00",
+                "description": "Access to fresh & delicious produce is one of the best things about living in Oaxaca, Mexico. How to shop for produce at Oaxaca markets.",
+                "breadcrumb": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#breadcrumb"
+                },
+                "inLanguage": "en-AU",
+                "potentialAction": [
+                  {
+                    "@type": "ReadAction",
+                    "target": [
+                      "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+                    ]
+                  }
+                ]
+              },
+              {
+                "@type": "ImageObject",
+                "inLanguage": "en-AU",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#primaryimage",
+                "url": "",
+                "contentUrl": ""
+              },
+              {
+                "@type": "BreadcrumbList",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#breadcrumb",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://anna.kiwi/anna-meanders-3/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Blog",
+                    "item": "https://anna.kiwi/category/blog/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Places &amp; People",
+                    "item": "https://anna.kiwi/category/blog/places-people/"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 5,
+                    "name": "Oaxaca guide: how to shop for produce at the market"
+                  }
+                ]
+              },
+              {
+                "@type": "WebSite",
+                "@id": "https://blog.anna.kiwi/#website",
+                "url": "https://blog.anna.kiwi/",
+                "name": "Anna McPhee",
+                "description": "Author of What Machines Can&#039;t Replace. Engineer, writer, and systems thinker.",
+                "publisher": {
+                  "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a"
+                },
+                "alternateName": "anna.kiwi",
+                "potentialAction": [
+                  {
+                    "@type": "SearchAction",
+                    "target": {
+                      "@type": "EntryPoint",
+                      "urlTemplate": "https://blog.anna.kiwi/?s={search_term_string}"
+                    },
+                    "query-input": {
+                      "@type": "PropertyValueSpecification",
+                      "valueRequired": true,
+                      "valueName": "search_term_string"
+                    }
+                  }
+                ],
+                "inLanguage": "en-AU"
+              },
+              {
+                "@type": [
+                  "Person",
+                  "Organization"
+                ],
+                "@id": "https://blog.anna.kiwi/#/schema/person/c2efde2ea86887835cf634c228c8c84a",
+                "name": "Anna McPhee",
+                "pronouns": "she/her",
+                "image": {
+                  "@type": "ImageObject",
+                  "inLanguage": "en-AU",
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "url": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "contentUrl": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1",
+                  "width": 900,
+                  "height": 900,
+                  "caption": "Anna McPhee"
+                },
+                "logo": {
+                  "@id": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=900%2C900&quality=80&ssl=1"
+                },
+                "description": "Finding connections in code, words, and wildflowers",
+                "sameAs": [
+                  "https://anna.kiwi/",
+                  "https://blog.anna.kiwi/",
+                  "https://whatmachinescantreplace.com/",
+                  "https://substack.com/@annamcphee",
+                  "https://distantsignal.substack.com/",
+                  "https://linkedin.com/in/annakiwi/",
+                  "https://github.com/annacmc",
+                  "https://bsky.app/profile/anna.kiwi",
+                  "https://mastodon.art/@annakiwi",
+                  "https://facebook.com/anna.meanders",
+                  "https://instagram.com/the.anna.kiwi",
+                  "https://au.pinterest.com/anna__kiwi/",
+                  "https://annameanders.tumblr.com/",
+                  "https://goodreads.com/author/show/14243556.Anna_McPhee",
+                  "https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG",
+                  "https://openlibrary.org/authors/OL16381061A/Anna_McPhee",
+                  "https://authors.org.nz/author/annamcphee/",
+                  "https://wikidata.org/wiki/Q139793812",
+                  "https://gravatar.com/annacmc"
+                ],
+                "url": "https://blog.anna.kiwi/author/kiwi/"
+              },
+              {
+                "@type": "HowTo",
+                "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#howto-1",
+                "name": "Oaxaca guide: how to shop for produce at the market",
+                "mainEntityOfPage": {
+                  "@id": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#article"
+                },
+                "description": "<strong>How to prepare fresh produce from the market in Mexico. </strong>This is done right when you get home from the mercado, before putting them away into the fridge and cupboards! It can take a little time, but it's worth it to know all of your fruits, vegetables &amp; salads are safe to eat right off the shelf. ",
+                "step": [
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644859842315",
+                    "name": "Trim &amp; shake",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "Shake off any visible dirt, and trim off things like roots, old leaves, and any parts of the fruit or vegetable which look undesirable/bad. It'll go a long way to cleaning them if the dirt is already off!"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644859927878",
+                    "name": "Rinse them off",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "Take your produce and give them a rinse off in some water to get any loose dirt and particals off, it doesn't need to be purified water at this point -  under the tap is just fine"
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644860048486",
+                    "name": "Soak &amp; Sanitise",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "You can buy microdyn from just about any supermarket, and many mini-marts and oxxos. It's a disinfecting liquid, and you add a few drops to a bowl of water, then put in your produce to soak. I tend to leave things up to 15 minutes - especially those which collect a lot of dirt and don't have a peel or skin, such as lettuces and fresh herbs. Some fruits in particular such as rasberries and strawberries can become waterlogged, so in those cases I soak them a bit less and/or use a separate citrus seed oil spray on them."
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644860488389",
+                    "name": "Drain &amp; dry",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "Once they are finished soaking, leave them to dry. I like using a drying rack, or a colander. The most important thing is to place them somewhere clean, and not right back on the surface you were preparing the pre-soaked produce on."
+                      }
+                    ]
+                  },
+                  {
+                    "@type": "HowToStep",
+                    "url": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/#how-to-step-1644860537765",
+                    "name": "Into the fridge and onto the shelves!",
+                    "itemListElement": [
+                      {
+                        "@type": "HowToDirection",
+                        "text": "Now, place your produce however you like to store them. It doesn't matter how, the main thing here is that you don't put them back into the bags or containers they arrived in unless the containers have also been thoroughly washed & sanitised. Otherwise you will just be undoing all your hard work!"
+                      }
+                    ]
+                  }
+                ],
+                "inLanguage": "en-AU"
+              }
+            ]
+          }
+        }
+      ],
+      "meta": [
+        {
+          "charset": "UTF-8"
+        },
+        {
+          "name": "viewport",
+          "content": "width=device-width, initial-scale=1"
+        },
+        {
+          "name": "robots",
+          "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        },
+        {
+          "name": "description",
+          "content": "Access to fresh & delicious produce is one of the best things about living in Oaxaca, Mexico. How to shop for produce at Oaxaca markets."
+        },
+        {
+          "property": "og:locale",
+          "content": "en_US"
+        },
+        {
+          "property": "og:type",
+          "content": "article"
+        },
+        {
+          "property": "og:title",
+          "content": "Oaxaca guide: how to shop for produce at the market"
+        },
+        {
+          "property": "og:description",
+          "content": "Access to fresh & delicious produce is one of the best things about living in Oaxaca, Mexico. How to shop for produce at Oaxaca markets."
+        },
+        {
+          "property": "og:url",
+          "content": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+        },
+        {
+          "property": "og:site_name",
+          "content": "Anna McPhee"
+        },
+        {
+          "property": "article:publisher",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:author",
+          "content": "https://facebook.com/anna.meanders"
+        },
+        {
+          "property": "article:published_time",
+          "content": "2022-02-21T03:52:19+00:00"
+        },
+        {
+          "property": "article:modified_time",
+          "content": "2025-08-06T12:13:11+00:00"
+        },
+        {
+          "property": "og:image",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna.png?fit=1200%2C675&quality=80&ssl=1"
+        },
+        {
+          "property": "og:image:width",
+          "content": "1200"
+        },
+        {
+          "property": "og:image:height",
+          "content": "675"
+        },
+        {
+          "property": "og:image:type",
+          "content": "image/png"
+        },
+        {
+          "name": "author",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:card",
+          "content": "summary_large_image"
+        },
+        {
+          "name": "twitter:label1",
+          "content": "Written by"
+        },
+        {
+          "name": "twitter:data1",
+          "content": "Anna McPhee"
+        },
+        {
+          "name": "twitter:label2",
+          "content": "Est. reading time"
+        },
+        {
+          "name": "twitter:data2",
+          "content": "7 minutes"
+        },
+        {
+          "name": "generator",
+          "content": "Site Kit by Google 1.193.0"
+        },
+        {
+          "property": "fediverse:creator",
+          "name": "fediverse:creator",
+          "content": "kiwi@blog.anna.kiwi"
+        },
+        {
+          "name": "msapplication-TileImage",
+          "content": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=270%2C270&quality=80&ssl=1"
+        }
+      ],
+      "links": [
+        {
+          "element": "link",
+          "rel": "canonical",
+          "href": "https://anna.kiwi/blog/places-people/oaxaca-market-guide/"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//secure.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//www.googletagmanager.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//widgets.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//s0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//0.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//1.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "dns-prefetch",
+          "href": "//2.gravatar.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//i0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "preconnect",
+          "href": "//c0.wp.com"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "type": "application/rss+xml",
+          "title": "Anna McPhee » Feed",
+          "href": "https://blog.anna.kiwi/feed/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (JSON)",
+          "type": "application/json+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fplaces-people%2Foaxaca-market-guide%2F"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "oEmbed (XML)",
+          "type": "text/xml+oembed",
+          "href": "https://blog.anna.kiwi/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fblog.anna.kiwi%2Fblog%2Fplaces-people%2Foaxaca-market-guide%2F&format=xml"
+        },
+        {
+          "element": "link",
+          "rel": "stylesheet",
+          "id": "all-css-b602e109601011413dc59bab73f9b0f7",
+          "href": "https://blog.anna.kiwi/_jb_static/??96ee21ebbc",
+          "type": "text/css",
+          "media": "all"
+        },
+        {
+          "element": "link",
+          "data-media": "all",
+          "onload": "this.media=this.dataset.media; delete this.dataset.media; this.removeAttribute( 'onload' );",
+          "rel": "stylesheet",
+          "id": "all-css-b602e109601011413dc59bab73f9b0f7",
+          "href": "https://blog.anna.kiwi/_jb_static/??96ee21ebbc",
+          "type": "text/css",
+          "media": "not all"
+        },
+        {
+          "element": "link",
+          "rel": "https://api.w.org/",
+          "href": "https://blog.anna.kiwi/wp-json/"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "JSON",
+          "type": "application/json",
+          "href": "https://blog.anna.kiwi/wp-json/wp/v2/posts/87943"
+        },
+        {
+          "element": "link",
+          "rel": "alternate",
+          "title": "ActivityPub (JSON)",
+          "type": "application/activity+json",
+          "href": "https://blog.anna.kiwi/?p=87943"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=32%2C32&quality=80&ssl=1",
+          "sizes": "32x32"
+        },
+        {
+          "element": "link",
+          "rel": "icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=192%2C192&quality=80&ssl=1",
+          "sizes": "192x192"
+        },
+        {
+          "element": "link",
+          "rel": "apple-touch-icon",
+          "href": "https://i0.wp.com/blog.anna.kiwi/wp-content/uploads/2025/08/Anna-profile-image-BW-e1755058584967.png?fit=180%2C180&quality=80&ssl=1"
+        }
+      ]
+    }
+  ]
+}
