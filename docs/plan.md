@@ -52,7 +52,8 @@
 
 ### Phase 3: Clean up
 
-- Fix the homepage canonical (`anna.kiwi/anna-meanders-3/`) and description
+- Fix every canonical that points at `anna.kiwi` (including the homepage's `anna.kiwi/anna-meanders-3/`) and the homepage description
+- Add top navigation: the blog header is empty
 - Replace the 8 placeholder footer links and the Blog/About links; build `/about/`
 - Remove the tag cloud and the duplicate book post on the homepage
 - Plugin audit: remove WordPress MCP 0.2.5 and WordPress Importer; decide on Site Kit and WPCode
@@ -66,12 +67,14 @@
 
 - Site plugin: Person `@id` `https://anna.kiwi/#anna` and `sameAs`, replacing snippet 114400
 - Book hub at `/book/` (Stage A)
+- Site plugin: book call to action after content, replacing snippet 114566
 - Book schema on `/book/`; fix `#author` and `datePublished` on whatmachinescantreplace.com
 - `ProfilePage` on `/about/`, `rel="me"` links
 - Sidenotes and footnote previews (footnote-sidenotes repository)
 - Voice notes block and placement script (voice-notes repository)
 - Geocities Mode (retro-homepage-mode repository)
 - 42 Countries map, country taxonomy and `Place` schema (places-map-block repository)
+- Author book patterns (author-book-patterns repository)
 - Anna approves the country for each travel post
 
 ### Phase 5: Switch the domain
@@ -97,8 +100,8 @@ See [the baseline](baseline/README.md) for the evidence.
 | Replace the relative `#author` ID with `https://anna.kiwi/#anna` | whatmachinescantreplace.com | 4 |
 | Make the book `datePublished` a consistent full date | whatmachinescantreplace.com and anna.kiwi | 4 |
 | Use one form of the Wikidata URL in `sameAs` | All three sites | 4 |
-| Fix the homepage canonical and description | blog.anna.kiwi | 3 |
-| Fix canonicals that point at anna.kiwi and redirect back (also affects posts and tag pages) | blog.anna.kiwi | 3 |
+| Fix canonicals that point at anna.kiwi and redirect back (homepage, posts and tag pages) | blog.anna.kiwi | 3 |
+| Fix the homepage description | blog.anna.kiwi | 3 |
 | Add `ProfilePage` on `/about/` and `rel="me"` links | blog.anna.kiwi | 4 |
 | Add Book schema on `/book/` | blog.anna.kiwi | 4 |
 | Add `Place` schema for travel posts | blog.anna.kiwi | 4 |
@@ -114,4 +117,3 @@ See [the baseline](baseline/README.md) for the evidence.
 - Which Goodreads book URL is right: 252448134 or 252137450? The book site currently uses both.
 - Where is whatmachinescantreplace.com hosted?
 - What are the book hub stages after Stage A?
-- Should the canonical fix cover every affected URL, not only the homepage?
