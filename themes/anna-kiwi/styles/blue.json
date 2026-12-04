@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Blue",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "ink",
+					"name": "Ink (aubergine)",
+					"color": "#2A1E2C"
+				},
+				{
+					"slug": "band",
+					"name": "Theme colour",
+					"color": "#C8D6E5"
+				},
+				{
+					"slug": "paper",
+					"name": "Paper",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "ink-soft",
+					"name": "Soft ink",
+					"color": "#665D67"
+				},
+				{
+					"slug": "white",
+					"name": "White",
+					"color": "#FFFFFF"
+				}
+			]
+		}
+	}
+}
