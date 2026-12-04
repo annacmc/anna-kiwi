@@ -1,0 +1,188 @@
+/**
+ * Appearance toggle and the phone/tablet menu overlay.
+ *
+ * @package anna-kiwi
+ */
+
+.wp-block-anna-kiwi-appearance-toggle {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--10);
+}
+
+/* The buttons only work with JavaScript, which sets data-mode first. */
+:root:not([data-mode]) .wp-block-anna-kiwi-appearance-toggle {
+	display: none;
+}
+
+.anna-kiwi-appearance__swatches {
+	display: flex;
+	align-items: center;
+}
+
+.anna-kiwi-appearance__swatch,
+.anna-kiwi-appearance__mode {
+	display: grid;
+	place-items: center;
+	width: var(--wp--custom--tap-target);
+	height: var(--wp--custom--tap-target);
+	margin-block: calc((var(--wp--preset--spacing--30) - var(--wp--custom--tap-target)) / 2);
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: inherit;
+	cursor: pointer;
+}
+
+/* As in the design: 28px wide, 44px tall. WCAG 2.2 AA asks for 24px. */
+.anna-kiwi-appearance__swatch {
+	width: calc(var(--wp--custom--swatch) * 2);
+}
+
+.anna-kiwi-appearance__swatch span {
+	box-sizing: border-box;
+	width: var(--wp--custom--swatch);
+	height: var(--wp--custom--swatch);
+	border: var(--wp--custom--border) solid var(--wp--preset--color--ink);
+	border-radius: 50%;
+}
+
+.anna-kiwi-appearance__swatch[aria-pressed="true"] span {
+	box-shadow: 0 0 0 2px var(--wp--preset--color--white), 0 0 0 calc(2px + var(--wp--custom--border)) var(--wp--preset--color--ink);
+}
+
+.anna-kiwi-appearance__mode svg {
+	display: block;
+}
+
+:root[data-mode="night"] .anna-kiwi-appearance__moon,
+:root:not([data-mode="night"]) .anna-kiwi-appearance__sun {
+	display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.anna-kiwi-appearance__mode svg {
+		transition: transform 0.5s var(--wp--custom--ease);
+	}
+
+	.anna-kiwi-appearance__mode:hover svg {
+		transform: rotate(-20deg);
+	}
+}
+
+.anna-kiwi-appearance__menu-button {
+	display: none;
+	align-items: center;
+	height: var(--wp--custom--tap-target);
+	margin-block: calc((var(--wp--preset--spacing--30) - var(--wp--custom--tap-target)) / 2);
+	padding: 0 var(--wp--preset--spacing--20);
+	border: var(--wp--custom--border) solid currentColor;
+	background: transparent;
+	color: inherit;
+	font-family: inherit;
+	font-size: var(--wp--preset--font-size--xs);
+	font-weight: 500;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+@media (max-width: 900px), (hover: none) {
+	.wp-block-anna-kiwi-appearance-toggle .anna-kiwi-appearance__menu-button {
+		display: inline-flex;
+	}
+}
+
+@media (max-width: 900px) {
+	.wp-block-anna-kiwi-appearance-toggle .anna-kiwi-appearance__swatches {
+		display: none;
+	}
+}
+
+/* Menu overlay ---------------------------------------------------------- */
+
+.anna-kiwi-menu {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	height: 100%;
+	max-height: none;
+	margin: 0;
+	padding: var(--wp--custom--gutter);
+	border: 0;
+	background-color: var(--wp--preset--color--band);
+	color: var(--wp--preset--color--ink);
+	overflow: auto;
+}
+
+.anna-kiwi-menu[open] {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--50);
+}
+
+.anna-kiwi-menu::backdrop {
+	background: transparent;
+}
+
+.anna-kiwi-menu__top {
+	display: flex;
+	justify-content: flex-end;
+}
+
+.anna-kiwi-menu .anna-kiwi-appearance__menu-button {
+	display: inline-flex;
+}
+
+.anna-kiwi-menu a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.anna-kiwi-menu a:hover {
+	text-decoration: underline;
+}
+
+.anna-kiwi-menu__links {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--wp--preset--spacing--20);
+}
+
+.anna-kiwi-menu__links a {
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--xl);
+	font-weight: 900;
+	line-height: var(--wp--custom--line-height--display);
+}
+
+.anna-kiwi-menu__things {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--wp--preset--spacing--30) var(--wp--preset--spacing--20);
+}
+
+.anna-kiwi-menu__thing {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--20);
+	min-height: var(--wp--custom--tap-target);
+	font-size: var(--wp--preset--font-size--s);
+}
+
+.anna-kiwi-menu__thing svg {
+	flex: none;
+}
+
+.anna-kiwi-menu__theme {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--20);
+}
+
+.anna-kiwi-menu__label {
+	font-size: var(--wp--preset--font-size--xs);
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}

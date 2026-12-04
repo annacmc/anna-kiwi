@@ -9,6 +9,7 @@
 	var ServerSideRender = wp.serverSideRender;
 	var useBlockProps = wp.blockEditor.useBlockProps;
 	var names = [
+		'anna-kiwi/appearance-toggle',
 		'anna-kiwi/side-tabs',
 	];
 

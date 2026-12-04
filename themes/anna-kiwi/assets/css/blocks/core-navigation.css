@@ -1,63 +1,14 @@
-.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container-open,
-.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container-close {
-	position: static;
-	display: inline-flex;
-	align-items: center;
-	height: var(--wp--custom--tap-target);
-	padding: 0 var(--wp--preset--spacing--20);
-	border: var(--wp--custom--border) solid currentColor;
-	background: transparent;
-	color: inherit;
-	font-family: inherit;
-	font-size: var(--wp--preset--font-size--xs);
-	font-weight: 500;
-	letter-spacing: 0.1em;
-	text-transform: uppercase;
-}
-
 .wp-block-navigation.is-style-main-menu .wp-block-navigation-item__content {
 	text-decoration: underline;
 }
 
-.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container-open {
-	margin-block: -10px;
-}
-
-.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container.is-menu-open {
-	padding: var(--wp--custom--gutter);
-}
-
-.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content {
-	padding-top: var(--wp--preset--spacing--50);
-}
-
-.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
-	gap: var(--wp--preset--spacing--20);
-}
-
-.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content {
-	font-family: var(--wp--preset--font-family--display);
-	font-size: var(--wp--preset--font-size--xl);
-	font-weight: 900;
-	line-height: 0.9;
-	text-decoration: none;
-}
-
-@media (min-width: 901px) {
-	.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container-open {
-		display: none;
-	}
-
-	.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container:not(.is-menu-open) {
-		display: block;
-		position: relative;
-		z-index: auto;
-		width: 100%;
-		background-color: inherit;
-		color: inherit;
-	}
-
-	.wp-block-navigation.is-style-main-menu .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__responsive-container-close {
+/*
+ * At 900px and below the MENU button in the appearance toggle takes over.
+ * Without JavaScript (no data-mode on <html>) the links stay, since the
+ * button cannot open the menu.
+ */
+@media (max-width: 900px) {
+	:root[data-mode] .wp-block-navigation.is-style-main-menu {
 		display: none;
 	}
 }

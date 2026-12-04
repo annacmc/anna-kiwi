@@ -208,7 +208,8 @@
 			"image": {
 				"portrait": "140px",
 				"cover": "200px"
-			}
+			},
+			"swatch": "14px"
 		}
 	},
 	"styles": {
