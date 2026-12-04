@@ -24,12 +24,10 @@ require_once get_theme_file_path( 'inc/scripts.php' );
  * instead of making separate requests.
  */
 function anna_kiwi_enqueue_styles() {
-	$version = wp_get_theme()->get( 'Version' );
-
-	wp_enqueue_style( 'anna-kiwi-style', get_stylesheet_uri(), array(), $version );
+	wp_enqueue_style( 'anna-kiwi-style', get_stylesheet_uri(), array(), anna_kiwi_asset_version( 'style.css' ) );
 	wp_style_add_data( 'anna-kiwi-style', 'path', get_theme_file_path( 'style.css' ) );
 
-	wp_enqueue_style( 'anna-kiwi-night', get_theme_file_uri( 'assets/css/night.css' ), array(), $version );
+	wp_enqueue_style( 'anna-kiwi-night', get_theme_file_uri( 'assets/css/night.css' ), array(), anna_kiwi_asset_version( 'assets/css/night.css' ) );
 	wp_style_add_data( 'anna-kiwi-night', 'path', get_theme_file_path( 'assets/css/night.css' ) );
 }
 add_action( 'wp_enqueue_scripts', 'anna_kiwi_enqueue_styles' );
@@ -72,15 +70,13 @@ add_action( 'after_setup_theme', 'anna_kiwi_editor_styles' );
  * Load one stylesheet per block type, only on pages where that block renders.
  */
 function anna_kiwi_enqueue_block_styles() {
-	$version = wp_get_theme()->get( 'Version' );
-
 	wp_enqueue_block_style(
 		'core/paragraph',
 		array(
 			'handle' => 'anna-kiwi-block-core-paragraph',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-paragraph.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-paragraph.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-paragraph.css' ),
 		)
 	);
 
@@ -90,7 +86,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-heading',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-heading.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-heading.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-heading.css' ),
 		)
 	);
 
@@ -100,7 +96,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-site-title',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-site-title.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-site-title.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-site-title.css' ),
 		)
 	);
 
@@ -110,7 +106,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-post-title',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-post-title.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-post-title.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-post-title.css' ),
 		)
 	);
 
@@ -120,7 +116,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-query-title',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-query-title.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-query-title.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-query-title.css' ),
 		)
 	);
 
@@ -130,7 +126,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-post-terms',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-post-terms.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-post-terms.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-post-terms.css' ),
 		)
 	);
 
@@ -140,7 +136,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-post-date',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-post-date.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-post-date.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-post-date.css' ),
 		)
 	);
 
@@ -150,7 +146,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-list',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-list.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-list.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-list.css' ),
 		)
 	);
 
@@ -160,7 +156,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-query',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-query.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-query.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-query.css' ),
 		)
 	);
 
@@ -170,7 +166,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-query-pagination',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-query-pagination.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-query-pagination.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-query-pagination.css' ),
 		)
 	);
 
@@ -180,7 +176,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-navigation',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-navigation.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-navigation.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-navigation.css' ),
 		)
 	);
 
@@ -190,7 +186,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-post-navigation-link',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-post-navigation-link.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-post-navigation-link.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-post-navigation-link.css' ),
 		)
 	);
 
@@ -200,7 +196,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-image',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-image.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-image.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-image.css' ),
 		)
 	);
 
@@ -210,7 +206,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-group',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-group.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-group.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-group.css' ),
 		)
 	);
 
@@ -220,7 +216,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-button',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-button.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-button.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-button.css' ),
 		)
 	);
 
@@ -230,7 +226,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-search',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-search.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-search.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-search.css' ),
 		)
 	);
 
@@ -240,7 +236,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-social-links',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-social-links.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-social-links.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-social-links.css' ),
 		)
 	);
 
@@ -250,7 +246,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-core-post-comments-form',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/core-post-comments-form.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/core-post-comments-form.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/core-post-comments-form.css' ),
 		)
 	);
 
@@ -260,7 +256,7 @@ function anna_kiwi_enqueue_block_styles() {
 			'handle' => 'anna-kiwi-block-jetpack-subscriptions',
 			'src'    => get_theme_file_uri( 'assets/css/blocks/jetpack-subscriptions.css' ),
 			'path'   => get_theme_file_path( 'assets/css/blocks/jetpack-subscriptions.css' ),
-			'ver'    => $version,
+			'ver'    => anna_kiwi_asset_version( 'assets/css/blocks/jetpack-subscriptions.css' ),
 		)
 	);
 }
