@@ -68,7 +68,7 @@ Open any HTML file in a browser to see the target. Resize the window to see the 
 | Dot field background | Theme script, not a block | Fixed full-window canvas. Breathing plus cursor bloom. Pauses when the tab is hidden. Off for reduced motion and Save-Data. Softened behind the reading column |
 | Post meta | Post Date, plus "N min read // N words" | Compute both on the server from the post content (about 230 words a minute) |
 | Voice note player | Custom block `anna-kiwi/voice-note` | Separate open-source repo `voice-notes`. Shows only when a post has audio |
-| Sidenotes | Separate open-source plugin `footnote-sidenotes` | Margin notes at ≥1100px, pink boxes below that. Anna writes this herself and credits Derek Hanson |
+| Sidenotes | Separate open-source plugin `footnote-sidenotes` | Margin notes at ≥1100px, pink boxes below that. Built in this project, not an external plugin; credits Derek Hanson ([decision 0006](../decisions/0006-build-sidenotes-ourselves.md)) |
 | Footnote previews | Same plugin | Hover or focus shows a card; full notes under NOTES |
 | Previous / next | Two cards, Post Navigation Link blocks restyled | Previous is white, next is the theme colour |
 | Related writing | Query Loop by shared tags, excluding previous and next | Same leader list style |

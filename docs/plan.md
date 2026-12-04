@@ -47,6 +47,7 @@
 - Set up Studio with the copy for local theme work
 - Mockups: homepage, book hub, sidenote layout with a wide margin, Geocities Mode, map page
 - Build the theme from the approved mockups, with a wide margin column
+- Run checks on pull requests: `theme.json`, JSON and PHP lint
 
 **Before activating the child theme:** Site Editor changes (templates, template parts and global styles) and theme settings are saved against the active theme. Activating `anna-kiwi` may not carry over what is set on Twenty Twenty-Five. Export or recreate those first, then compare with the before screenshots. The site must look the same until the redesign.
 
@@ -62,6 +63,7 @@
 - Find and fix broken internal and external links in 103 posts
 - Cross-links and series navigation (Lesvos, Overland Asia)
 - Tidy categories and tags
+- Replace placeholder text from the design handoff (404, credits row, collections, Speaker links)
 
 ### Phase 4: Build
 
@@ -70,11 +72,12 @@
 - Site plugin: book call to action after content, replacing snippet 114566
 - Book schema on `/book/`; fix `#author` and `datePublished` on whatmachinescantreplace.com
 - `ProfilePage` on `/about/`, `rel="me"` links
-- Sidenotes and footnote previews (footnote-sidenotes repository)
+- Sidenotes and footnote previews (footnote-sidenotes repository), built by us with credits ([decision 0006](decisions/0006-build-sidenotes-ourselves.md))
 - Voice notes block and placement script (voice-notes repository)
-- Geocities Mode (retro-homepage-mode repository)
+- Geocities Mode, built in the theme (spec in [the design handoff](design/HANDOFF.md))
 - 42 Countries map, country taxonomy and `Place` schema (places-map-block repository)
 - Author book patterns (author-book-patterns repository)
+- Colophon page with credits
 - Anna approves the country for each travel post
 
 ### Phase 5: Switch the domain
@@ -117,3 +120,5 @@ See [the baseline](baseline/README.md) for the evidence.
 - Which Goodreads book URL is right: 252448134 or 252137450? The book site currently uses both.
 - Where is whatmachinescantreplace.com hosted?
 - What are the book hub stages after Stage A?
+- What is the garden, the fourth side tab?
+- How do visitors switch in and out of Geocities Mode?
