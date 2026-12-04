@@ -1,29 +1,58 @@
 /**
- * Night mode custom properties.
+ * Night mode and colour themes.
  *
- * The .page wrapper paints the paper colour and sets its text in fg, as the
- * prototype does (docs/design/html: .page { color: var(--fg) } and .dots
- * { background-color: var(--paper) }). With data-mode="night", only paper,
- * soft ink, fg and surface change. Ink, white and the band colour stay as
- * they are, so colour blocks keep their pastel background with ink text.
+ * The choice lives on <html> as data-mode and data-theme. A small inline
+ * script in the head sets both before the first paint (inc/appearance.php).
+ * In night mode only paper, soft ink, fg and surface change. Ink, white and
+ * the band colour stay as they are, so colour blocks keep their pastel
+ * background with ink text.
+ *
+ * The band colours for each theme come from theme.json and styles/*.json and
+ * are printed as --anna-kiwi-band-* custom properties next to this file.
  *
  * @package anna-kiwi
  */
 
-.page {
+body {
 	background-color: var(--wp--preset--color--paper);
 	color: var(--wp--custom--fg);
 }
 
 @media (prefers-reduced-motion: no-preference) {
-	.page {
+	body {
 		transition: background-color 0.4s ease, color 0.4s ease;
 	}
 }
 
-.page[data-mode="night"] {
+:root[data-mode="night"] {
 	--wp--preset--color--paper: var(--wp--custom--night--paper);
 	--wp--preset--color--ink-soft: color-mix(in srgb, var(--wp--custom--night--fg) 72%, var(--wp--custom--night--paper));
 	--wp--custom--fg: var(--wp--custom--night--fg);
 	--wp--custom--surface: var(--wp--custom--night--surface);
+	--wp--custom--dot--color: color-mix(in srgb, var(--wp--custom--night--fg) 16%, var(--wp--custom--night--paper));
+	color-scheme: dark;
+}
+
+/* Without JavaScript, follow the system setting. */
+@media (prefers-color-scheme: dark) {
+	:root:not([data-mode]) {
+		--wp--preset--color--paper: var(--wp--custom--night--paper);
+		--wp--preset--color--ink-soft: color-mix(in srgb, var(--wp--custom--night--fg) 72%, var(--wp--custom--night--paper));
+		--wp--custom--fg: var(--wp--custom--night--fg);
+		--wp--custom--surface: var(--wp--custom--night--surface);
+		--wp--custom--dot--color: color-mix(in srgb, var(--wp--custom--night--fg) 16%, var(--wp--custom--night--paper));
+		color-scheme: dark;
+	}
+}
+
+:root[data-theme="pink"] {
+	--wp--preset--color--band: var(--anna-kiwi-band-pink);
+}
+
+:root[data-theme="sage"] {
+	--wp--preset--color--band: var(--anna-kiwi-band-sage);
+}
+
+:root[data-theme="blue"] {
+	--wp--preset--color--band: var(--anna-kiwi-band-blue);
 }

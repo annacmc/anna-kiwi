@@ -11,6 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 require_once get_theme_file_path( 'inc/block-bindings.php' );
 require_once get_theme_file_path( 'inc/render.php' );
+require_once get_theme_file_path( 'inc/appearance.php' );
 
 /**
  * Load the root stylesheet and the night mode custom properties on the front end.
