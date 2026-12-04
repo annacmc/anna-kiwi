@@ -263,7 +263,10 @@ function anna_kiwi_register_block_styles() {
 			'card-previous' => __( 'Card, previous', 'anna-kiwi' ),
 			'card-next'     => __( 'Card, next', 'anna-kiwi' ),
 		),
-		'core/image'                 => array( 'arch' => __( 'Arch', 'anna-kiwi' ) ),
+		'core/image'                 => array(
+				'arch'       => __( 'Arch', 'anna-kiwi' ),
+				'book-cover' => __( 'Book cover', 'anna-kiwi' ),
+			),
 		'core/group'                 => array(
 			'surface'     => __( 'Dark surface', 'anna-kiwi' ),
 			'placeholder' => __( 'Placeholder for a custom block', 'anna-kiwi' ),

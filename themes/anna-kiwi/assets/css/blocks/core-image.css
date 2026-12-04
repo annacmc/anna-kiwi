@@ -6,6 +6,7 @@
 
 .wp-block-image.is-style-arch img {
 	display: block;
+	width: var(--wp--custom--image--portrait);
 	border-radius: 999px 999px 0 0;
 	object-position: 50% 30%;
 }
@@ -37,4 +38,14 @@
 		white-space: normal;
 		transform: none;
 	}
+}
+
+.wp-block-image.is-style-book-cover {
+	flex: none;
+	margin: 0;
+}
+
+.wp-block-image.is-style-book-cover img {
+	display: block;
+	width: var(--wp--custom--image--cover);
 }

@@ -10,8 +10,8 @@
 
 ?>
 <!-- wp:group {"metadata":{"name":"Book feature"},"className":"is-style-surface","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"},"blockGap":"var:preset|spacing|40"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
-<div class="wp-block-group is-style-surface" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:image {"width":"200px","aspectRatio":"2/3","scale":"cover","sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/wmcr-cover.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Cover of What Machines Can’t Replace by Anna McPhee', 'anna-kiwi' ); ?>" style="aspect-ratio:2/3;object-fit:cover;width:200px"/></figure>
+<div class="wp-block-group is-style-surface" style="padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--40)"><!-- wp:image {"aspectRatio":"2/3","scale":"cover","sizeSlug":"full","linkDestination":"none","className":"is-style-book-cover"} -->
+<figure class="wp-block-image size-full is-style-book-cover"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/wmcr-cover.jpg' ) ); ?>" alt="<?php esc_attr_e( 'Cover of What Machines Can’t Replace by Anna McPhee', 'anna-kiwi' ); ?>" style="aspect-ratio:2/3;object-fit:cover"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:group {"metadata":{"name":"Book text"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"},"layout":{"selfStretch":"fill","flexSize":null}},"layout":{"type":"flex","orientation":"vertical","flexWrap":"nowrap"}} -->

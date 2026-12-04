@@ -204,6 +204,10 @@
 			"dot": {
 				"color": "#D6D6D6",
 				"size": "22px"
+			},
+			"image": {
+				"portrait": "140px",
+				"cover": "200px"
 			}
 		}
 	},
