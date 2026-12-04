@@ -14,6 +14,10 @@ Build a WordPress **block theme** that looks and behaves exactly like the pages 
 | `html/archive.html` | Collection / category archive, grouped by year |
 | `html/404.html` | Not found |
 | `html/search.html` | Search results |
+| `html/geocities/index.html` | Geocities Mode homepage |
+| `html/geocities/single.html` | Geocities Mode single post |
+| `html/assets/geocities.css` | Geocities Mode styles. Colours and timing are custom properties on `[data-geo]` |
+| `html/assets/geocities.js` | Dial-up screen and sparkle trail, plain JavaScript, about 4 KB |
 | `html/assets/site.css` | All styles. Tokens are the custom properties on `.page` |
 | `html/assets/site.js` | All front-end behaviour, plain JavaScript, about 8 KB |
 | `html/assets/img/` | Images used in the mockups (real content from the blog) |
@@ -76,12 +80,52 @@ Open any HTML file in a browser to see the target. Resize the window to see the 
 | Archive year groups | Custom render or Query Loop grouped by year | Year in Saira 40, soft ink, sticky beside its posts. Stacks on phones |
 | Pagination | Query Pagination restyled as square buttons | Current page filled with the theme colour |
 
+## Geocities Mode
+
+Geocities Mode shows the same site as a late-1990s home page. It is a second look for the same content, not a second site.
+
+### Rules
+
+1. **No separate content.** Every word comes from the same WordPress data as the main theme: site title, tagline, menus, posts, categories, the book block, footnotes and sidenotes. Geocities Mode adds only decoration.
+2. **Decoration comes from CSS**, not from content. Examples: the `~*~` around the WordArt name, the `✦` and `:)` on headings (class `deco`), the NEW! badge on the newest post, the starfield, the rainbow rules, the bevelled buttons.
+3. **The pixel chicken and mouse** are inline SVG in a template part. They are decoration (`aria-hidden="true"`).
+4. **The badges in the footer** are decoration (`aria-hidden="true"`). The real links are the text links above them.
+5. **"Back to 2026 →"** leaves Geocities Mode and returns to the same URL in the main theme.
+
+### Pieces
+
+| Piece | Source of the content | Notes |
+|---|---|---|
+| WordArt name and tagline | Site Title and Site Tagline blocks | Comic Sans gradient text with a hard shadow |
+| Ticker | Query Loop, latest 4 post titles | `aria-hidden="true"` because the same posts are in Recent writing. Pauses on hover. Still under reduced motion |
+| Left frame | The main menu, the side-tabs menu, and the published post count | Counter digits come from the real count. Bevelled buttons |
+| Recent writing | The same Query Loop as the main homepage | Category and date in brackets after each title |
+| Book block | The same book pattern as the main homepage | Dashed pink box |
+| Collections | The same collections data as the main homepage | Shown as a table, name and count |
+| Single post | Same post content | Sidenotes become yellow notes with a pink shadow. Footnote preview is a Windows-style tooltip. Images get ridged frames. The voice note player is a grey bevel with a green screen |
+| Dial-up screen | Site Title for the dialog title | Shows once per browser session (`sessionStorage` key `anna-geo-dialup`). About 3.6 seconds. Skip button, × and Esc close it. Focus starts on Skip and goes back after. Status changes are read out (`role="status"`). Not shown under reduced motion |
+| Sparkle trail | None (decoration) | Mouse only, not touch. At most 24 sparkles. Stops when the mouse is still. Never blocks clicks. Off under reduced motion |
+
+### Phones
+
+At 700px and below: the side frame goes above the main frame, the menu buttons wrap, the book cover sits above the book text, and the voice player stacks. Open the two pages at 390px to see the target.
+
+### How to switch to Geocities Mode
+
+This is a decision for the build. The plan must compare the options and ask Anna before it chooses. The options to compare:
+
+- **Query variable** (for example `?mode=geocities`) chosen with a `*_template_hierarchy` filter, with `geocities-` templates. Edge caching works because the URL is different. Internal links must keep the variable.
+- **A cookie or localStorage switch** with a page reload. Simple, but a cookie can break edge caching on WordPress.com.
+- **A Site Editor style variation.** Not enough by itself, because Geocities Mode changes the layout, not only colours and fonts.
+
 ## Things still to confirm with Anna
 
 - The 404 sentence is placeholder text.
 - "Hosted on WordPress.com" in the credits row is placeholder text.
 - The one-line collection descriptions come from the first sentence of each category description. Anna may want shorter lines.
 - The speaker page ends with four social links that point to `#`. Remove or fix them in content.
+- Geocities Mode: the dial-up status lines ("Dialing…", "Connected at 56,000 bps") and "Back to 2026 →" are theme labels. Anna approves them before launch.
+- Geocities Mode: which switch to use (see "How to switch to Geocities Mode").
 
 ## Credits for the colophon
 
