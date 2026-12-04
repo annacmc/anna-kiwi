@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "anna-kiwi/footer-menu",
+	"title": "Footer menu",
+	"category": "theme",
+	"icon": "list-view",
+	"description": "One column of footer links: the menu's name as a heading and its items. Edit them in Appearance → Menus.",
+	"textdomain": "anna-kiwi",
+	"attributes": {
+		"location": {
+			"type": "string",
+			"enum": [ "footer-elsewhere", "footer-site" ],
+			"default": "footer-elsewhere"
+		}
+	},
+	"supports": {
+		"html": false,
+		"reusable": false
+	},
+	"editorScript": "anna-kiwi-blocks-editor",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}
