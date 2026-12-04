@@ -1,13 +1,25 @@
 /**
  * Night mode custom properties.
  *
- * Applies when the .page wrapper carries data-mode="night", as in
- * docs/design/html/assets/site.css. Only paper, soft ink, fg and surface
- * change. Ink, white and the band colour stay as they are, so colour blocks
- * keep their pastel background with ink text.
+ * The .page wrapper paints the paper colour and sets its text in fg, as the
+ * prototype does (docs/design/html: .page { color: var(--fg) } and .dots
+ * { background-color: var(--paper) }). With data-mode="night", only paper,
+ * soft ink, fg and surface change. Ink, white and the band colour stay as
+ * they are, so colour blocks keep their pastel background with ink text.
  *
  * @package anna-kiwi
  */
+
+.page {
+	background-color: var(--wp--preset--color--paper);
+	color: var(--wp--custom--fg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.page {
+		transition: background-color 0.4s ease, color 0.4s ease;
+	}
+}
 
 .page[data-mode="night"] {
 	--wp--preset--color--paper: var(--wp--custom--night--paper);
