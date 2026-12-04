@@ -14,10 +14,8 @@
  */
 
 /*
- * Planned work (no functional code yet):
+ * Planned work:
  *
- * - Yoast Person node: set @id to https://anna.kiwi/#anna and add sameAs.
- *   Replaces WPCode snippet 114400.
  * - Book call to action after post content.
  *   Replaces WPCode snippet 114566.
  */
@@ -27,3 +25,4 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 require_once __DIR__ . '/inc/collection-short-line.php';
+require_once __DIR__ . '/inc/person-schema.php';
