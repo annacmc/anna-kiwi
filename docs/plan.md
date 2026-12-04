@@ -102,7 +102,7 @@ See [the baseline](baseline/README.md) for the evidence.
 | One Person `@id`, `https://anna.kiwi/#anna`, replacing the Yoast hash ID | blog.anna.kiwi | 4 |
 | Replace the relative `#author` ID with `https://anna.kiwi/#anna` | whatmachinescantreplace.com | 4 |
 | Make the book `datePublished` a consistent full date | whatmachinescantreplace.com and anna.kiwi | 4 |
-| Use one form of the Wikidata URL in `sameAs` | All three sites | 4 |
+| Use one form of the Wikidata URL in `sameAs` ([decision 0007](decisions/0007-wikidata-url-form.md)) | All three sites | 4 |
 | Fix canonicals that point at anna.kiwi and redirect back (homepage, posts and tag pages) | blog.anna.kiwi | 3 |
 | Fix the homepage description | blog.anna.kiwi | 3 |
 | Add `ProfilePage` on `/about/` and `rel="me"` links | blog.anna.kiwi | 4 |
