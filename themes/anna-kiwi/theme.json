@@ -200,6 +200,10 @@
 				"paper": "#1C141D",
 				"fg": "#F3ECEF",
 				"surface": "#2E2331"
+			},
+			"dot": {
+				"color": "#D6D6D6",
+				"size": "22px"
 			}
 		}
 	},
