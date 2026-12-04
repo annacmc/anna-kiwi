@@ -49,6 +49,17 @@ a:hover {
 	outline-offset: 3px;
 }
 
+/*
+ * Controls with their own fill draw the ring inside, on the fill. Their text
+ * colour is chosen against the fill, not against what surrounds them, so an
+ * outside ring in currentColor can vanish (a paper-coloured label on a
+ * paper-coloured page). Text-link buttons have no fill and keep the outside
+ * ring.
+ */
+:where(.wp-element-button, .anna-kiwi-collections__card, .sd-button):not(.is-style-text-link > *):focus-visible {
+	outline-offset: -5px;
+}
+
 ::selection {
 	background-color: var(--wp--preset--color--band);
 	color: var(--wp--preset--color--ink);
