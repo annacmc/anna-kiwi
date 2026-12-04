@@ -1,0 +1,26 @@
+# Deploys the theme to the WordPress.com copy (annacmc3.wpcomstaging.com)
+# through WordPress.com GitHub Deployments in advanced mode.
+# The artifact must be called "wpcom". It holds only themes/anna-kiwi,
+# so the site's /wp-content/themes/anna-kiwi gets the theme and nothing else.
+name: Deploy theme to WordPress.com
+
+on:
+  push:
+    branches:
+      - trunk
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build the theme artifact
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload the theme
+        uses: actions/upload-artifact@v4
+        with:
+          name: wpcom
+          path: |
+            themes/anna-kiwi
+            !themes/anna-kiwi/**/.DS_Store
+          retention-days: 1
