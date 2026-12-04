@@ -1,0 +1,89 @@
+/**
+ * Book call to action (inc/book-cta.php).
+ *
+ * The same look as WPCode snippet 114566. The card keeps its own colours in
+ * day and night mode, so every colour pair below is checked against the card.
+ *
+ * - Eyebrow: #866613 on #F7F1DE is 4.74:1 (was #E5B743, 1.66:1). Same hue and
+ *   saturation as before, only darker.
+ * - Button focus ring: #172663 on #F7F1DE is 12.45:1. The theme's ring is in
+ *   currentColor, which here is the button's cream label (1.04:1 on the card).
+ *
+ * @package anna-kiwi-site
+ */
+
+.anna-kiwi-book-cta {
+	--anna-kiwi-book-cta-card: #f7f1de;
+	--anna-kiwi-book-cta-ink: #172663;
+	--anna-kiwi-book-cta-label: #f9f5ec;
+	--anna-kiwi-book-cta-eyebrow: #866613;
+
+	max-width: 900px;
+	margin: 3em auto;
+	padding: 40px;
+	display: flex;
+	gap: 32px;
+	align-items: center;
+	background: var(--anna-kiwi-book-cta-card);
+	color: var(--anna-kiwi-book-cta-ink);
+	border-radius: 14px;
+	font-family: Inter, sans-serif;
+}
+
+.anna-kiwi-book-cta__image {
+	width: 160px;
+	height: auto;
+	display: block;
+	border-radius: 5px;
+	box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+}
+
+.anna-kiwi-book-cta__eyebrow {
+	font-family: "Caveat", cursive;
+	font-size: 1.7rem;
+	color: var(--anna-kiwi-book-cta-eyebrow);
+	margin: 0 0 6px;
+	line-height: 1;
+}
+
+.anna-kiwi-book-cta__headline {
+	font-family: "Playfair Display", Georgia, serif;
+	font-weight: 700;
+	font-size: 1.9rem;
+	line-height: 1.2;
+	margin: 0 0 12px;
+}
+
+.anna-kiwi-book-cta__text {
+	font-size: 16px;
+	line-height: 1.6;
+	opacity: 0.9;
+	margin: 0 0 20px;
+}
+
+.anna-kiwi-book-cta__button {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 14px 26px;
+	background: var(--anna-kiwi-book-cta-ink);
+	color: var(--anna-kiwi-book-cta-label);
+	border-radius: 7px;
+	font-size: 16px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.anna-kiwi-book-cta__button:focus-visible {
+	outline: 3px solid var(--anna-kiwi-book-cta-ink);
+	outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+	.anna-kiwi-book-cta {
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		padding: 28px;
+	}
+}
