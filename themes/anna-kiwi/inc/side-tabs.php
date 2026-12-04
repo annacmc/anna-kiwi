@@ -26,6 +26,8 @@ add_action( 'after_setup_theme', 'anna_kiwi_register_menus' );
 /**
  * The top-level items in the side-tabs menu, with their icon.
  *
+ * Items whose URL is # or empty are skipped.
+ *
  * @return array{label: string, items: array<int, array{title: string, url: string, icon: string, target: string}>}
  */
 function anna_kiwi_side_tab_items() {
@@ -48,6 +50,12 @@ function anna_kiwi_side_tab_items() {
 
 	foreach ( (array) wp_get_nav_menu_items( $menu->term_id ) as $item ) {
 		if ( (int) $item->menu_item_parent ) {
+			continue;
+		}
+
+		// A URL of # or nothing marks a feature that is not built yet. Leave
+		// it out until it has a page, so no link goes nowhere.
+		if ( in_array( trim( (string) $item->url ), array( '', '#' ), true ) ) {
 			continue;
 		}
 
