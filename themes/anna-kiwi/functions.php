@@ -35,6 +35,32 @@ function anna_kiwi_enqueue_styles() {
 add_action( 'wp_enqueue_scripts', 'anna_kiwi_enqueue_styles' );
 
 /**
+ * Preload the two fonts every page shows above the fold.
+ *
+ * The site title is set in Saira Extra Condensed at a very large size. When
+ * it arrives after the first paint, the fallback's different metrics resize
+ * the header and push the page down. Preloading both fonts lets them arrive
+ * with the stylesheet. The URLs match the @font-face src that theme.json
+ * prints, so the browser reuses the preloaded files.
+ *
+ * @param array $resources Resources to preload.
+ * @return array Resources with the fonts added.
+ */
+function anna_kiwi_preload_fonts( $resources ) {
+	foreach ( array( 'saira-extra-condensed-900', 'inter-variable' ) as $font ) {
+		$resources[] = array(
+			'href'        => get_theme_file_uri( 'assets/fonts/' . $font . '.woff2' ),
+			'as'          => 'font',
+			'type'        => 'font/woff2',
+			'crossorigin' => 'anonymous',
+		);
+	}
+
+	return $resources;
+}
+add_filter( 'wp_preload_resources', 'anna_kiwi_preload_fonts' );
+
+/**
  * Load the same stylesheets in the block editor.
  */
 function anna_kiwi_editor_styles() {
