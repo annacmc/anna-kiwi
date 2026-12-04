@@ -12,6 +12,7 @@
 		'anna-kiwi/appearance-toggle',
 		'anna-kiwi/side-tabs',
 		'anna-kiwi/collections',
+		'anna-kiwi/botanical',
 	];
 
 	names.forEach( function ( name ) {
