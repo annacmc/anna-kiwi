@@ -1,6 +1,6 @@
 <?php
 /**
- * Side tabs: a menu location, and an icon for each item.
+ * Side tabs: an icon for each item in the Side tabs menu.
  *
  * Anna edits the items in Appearance → Menus and picks an icon for each one.
  * The anna-kiwi/side-tabs block prints them on wide screens, and the menu
@@ -14,56 +14,25 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Register the side-tabs menu location.
- */
-function anna_kiwi_register_menus() {
-	register_nav_menus(
-		array( 'side-tabs' => __( 'Side tabs', 'anna-kiwi' ) )
-	);
-}
-add_action( 'after_setup_theme', 'anna_kiwi_register_menus' );
-
-/**
  * The top-level items in the side-tabs menu, with their icon.
  *
- * Items whose URL is # or empty are skipped.
+ * Items whose URL is # or empty are skipped (see anna_kiwi_menu()).
  *
  * @return array{label: string, items: array<int, array{title: string, url: string, icon: string, target: string}>}
  */
 function anna_kiwi_side_tab_items() {
-	$locations = get_nav_menu_locations();
-	$result    = array(
-		'label' => __( 'Things', 'anna-kiwi' ),
+	$menu   = anna_kiwi_menu( 'side-tabs' );
+	$result = array(
+		'label' => '' !== $menu['label'] ? $menu['label'] : __( 'Things', 'anna-kiwi' ),
 		'items' => array(),
 	);
 
-	if ( empty( $locations['side-tabs'] ) ) {
-		return $result;
-	}
-
-	$menu = wp_get_nav_menu_object( $locations['side-tabs'] );
-	if ( ! $menu ) {
-		return $result;
-	}
-
-	$result['label'] = $menu->name;
-
-	foreach ( (array) wp_get_nav_menu_items( $menu->term_id ) as $item ) {
-		if ( (int) $item->menu_item_parent ) {
-			continue;
-		}
-
-		// A URL of # or nothing marks a feature that is not built yet. Leave
-		// it out until it has a page, so no link goes nowhere.
-		if ( in_array( trim( (string) $item->url ), array( '', '#' ), true ) ) {
-			continue;
-		}
-
+	foreach ( $menu['items'] as $item ) {
 		$result['items'][] = array(
-			'title'  => $item->title,
-			'url'    => $item->url,
-			'icon'   => (string) get_post_meta( $item->ID, '_anna_kiwi_icon', true ),
-			'target' => $item->target,
+			'title'  => $item['title'],
+			'url'    => $item['url'],
+			'icon'   => (string) get_post_meta( $item['id'], '_anna_kiwi_icon', true ),
+			'target' => $item['target'],
 		);
 	}
 

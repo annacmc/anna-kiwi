@@ -1,6 +1,6 @@
 <?php
 /**
- * Tests for themes/anna-kiwi/inc/side-tabs.php. Plain PHP, no WordPress needed:
+ * Tests for themes/anna-kiwi/inc/side-tabs.php (with inc/menus.php). Plain PHP, no WordPress needed:
  *
  *     php tests/theme/side-tabs-test.php
  *
@@ -57,6 +57,7 @@ function item( $id, $title, $url, $parent = 0 ) {
 	);
 }
 
+require dirname( __DIR__, 2 ) . '/themes/anna-kiwi/inc/menus.php';
 require dirname( __DIR__, 2 ) . '/themes/anna-kiwi/inc/side-tabs.php';
 
 $failures = 0;
