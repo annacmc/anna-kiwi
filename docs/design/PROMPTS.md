@@ -9,7 +9,7 @@ These are the prompts for turning the approved design in this folder into a bloc
 | **Anna** | Decides, tests in the browser, pushes, merges. Only Anna pushes or merges |
 | **Claude Code** (lead) | Plans in `planning/PLAN.md`, builds, runs checks, writes a DONE entry |
 | **Codex** (reviewer) | Reviews each task through `duo-review`. Uses the metered OpenAI Enterprise workspace, so only for real tasks |
-| **Claude (chat)** | Design work in Claude Design. Geocities Mode is next there |
+| **Claude (chat)** | Design work in Claude Design. Geocities Mode is designed (see Prompt 6) |
 
 Where things live:
 
@@ -141,6 +141,25 @@ Work only in the new worktree. Point the Studio site at it first: ln -sfn <workt
 Write the DONE entry with the scores before and after, then run duo-review trunk. Fix what Codex finds. Do not push. No co-author or "Generated with" lines. Never commit planning/.
 ```
 
+## Prompt 6: Geocities Mode
+
+```
+duo start geocities-mode "Geocities Mode: a second look for the same content"
+
+Work only in the new worktree. Point the Studio site at it first: ln -sfn <worktree>/themes/anna-kiwi ~/Studio/anna-mcphee/wp-content/themes/anna-kiwi. Read planning/PROTOCOL.md and the "Geocities Mode" section of docs/design/HANDOFF.md, then write planning/PLAN.md before any edit.
+
+The targets are docs/design/html/geocities/index.html and single.html, with assets/geocities.css and assets/geocities.js.
+
+1. In the plan, compare the ways to switch to Geocities Mode that HANDOFF.md lists (query variable, cookie or localStorage, style variation). Say how each one works with WordPress.com edge caching. Stop and ask Anna which one to use before you build the switch.
+2. Build Geocities Mode templates for the homepage and single posts, and a fallback for every other template (archive, page, search, 404) that uses the Geocities header, frame and footer around the normal content.
+3. Use the same blocks and data as the main theme. No new content and no hard-coded text, except the theme labels HANDOFF.md lists for Anna to approve.
+4. Load geocities.css and geocities.js only in Geocities Mode, with defer. No dependencies. The VT323 font is self-hosted as WOFF2, like the other fonts.
+5. The "Geocities Mode" side tab enters the mode. "Back to 2026 →" leaves it and stays on the same post or page.
+6. Accessibility: keyboard and screen reader check of the dial-up screen (focus, Esc, status read out), reduced motion turns off the dial-up screen, sparkles, ticker and blinking, and contrast is AA for the body text.
+
+Check both templates in the browser against the targets at 1440 and 390, with reduced motion on and off. Write the DONE entry and run duo-review trunk. Fix what Codex finds. Do not push. No co-author or "Generated with" lines. Never commit planning/.
+```
+
 ## Codex review brief
 
 `duo-review` sends Codex the diff. If Codex asks for a brief, or you start a review by hand, use this:
@@ -164,4 +183,4 @@ Reply with blocking issues first, then suggestions. Be specific: file, line, and
 
 - Anna reviews each PR on the Studio site, then pushes and merges.
 - Then GitHub deployments to the WordPress.com copy, and Kosh again on annacmc3.wpcomstaging.com.
-- Geocities Mode is designed in Claude Design on a new page of the same canvas, then built as its own task with these same steps.
+- Geocities Mode is designed on the "Geocities Mode" page of the same canvas. Build it with Prompt 6 after Prompts 2 to 5.

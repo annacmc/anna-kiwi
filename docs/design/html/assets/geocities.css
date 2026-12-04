@@ -1,0 +1,82 @@
+/* Geocities Mode: style variation of the anna.kiwi theme. Same content, extra decoration. */
+body{margin:0}
+.geo{min-height:100%;color:#FFFF66;font-family:"Times New Roman",Times,serif;font-size:17px;line-height:1.45;
+background-color:#000040;background-image:radial-gradient(#FFFFFF 1px,transparent 1.5px),radial-gradient(#9FD3FF 1px,transparent 1.5px),radial-gradient(#FFFFFF .6px,transparent 1px);background-size:120px 120px,180px 180px,60px 60px;background-position:0 0,40px 70px,25px 15px}
+.geo a{color:#66CCFF}.geo a:visited{color:#CC99FF}.geo a:hover{color:#FFFFFF;background:#FF00CC}
+.geo a:focus-visible,.geo button:focus-visible,.geo input:focus-visible,.geo textarea:focus-visible{outline:3px dashed #FFFF66;outline-offset:2px}
+.wordart{font-family:"Comic Sans MS","Comic Neue",cursive;font-weight:700;font-size:64px;line-height:1;margin:0;background:linear-gradient(180deg,#FFF200 0%,#FF7A00 45%,#FF00CC 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(4px 4px 0 #000000) drop-shadow(-1px -1px 0 #FFFFFF);letter-spacing:2px}
+.comic{font-family:"Comic Sans MS","Comic Neue",cursive}
+.pixel{font-family:"VT323",monospace}
+.rainbow{height:6px;border:0;margin:16px 0;background:linear-gradient(90deg,#FF0000,#FF9900,#FFFF00,#00FF00,#00CCFF,#6633FF,#FF00CC)}
+.marquee{overflow:hidden;white-space:nowrap;background:#000000;border:2px inset #808080;padding:4px 0}
+.marquee span{display:inline-block;padding-left:100%;animation:scroll 18s linear infinite;color:#00FF00;font-family:"VT323",monospace;font-size:24px}
+.marquee:hover span{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-100%)}}
+.bevel{display:block;padding:6px 10px;margin:0 0 6px;background:#C0C0C0;color:#000000 !important;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:700;border:3px outset #E8E8E8;text-align:center}
+.bevel:hover{background:#FF00CC !important;color:#FFFFFF !important}.bevel:active{border-style:inset}
+.frame{border:4px ridge #C0C0C0;background:rgba(0,0,64,.82)}
+.new{display:inline-block;background:#FF0000;color:#FFFF00;font-family:Arial,sans-serif;font-size:11px;font-weight:700;padding:1px 5px;transform:rotate(-6deg);animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.construction{height:28px;background:repeating-linear-gradient(-45deg,#FFCC00 0 18px,#000000 18px 36px);border:2px solid #000000}
+.counter{display:inline-flex;gap:2px;background:#000000;padding:3px;border:2px inset #808080}.counter span{display:inline-block;width:18px;text-align:center;background:#1A1A1A;color:#FF3333;font-family:"VT323",monospace;font-size:24px;line-height:1.1}
+.ring{border:3px double #FFFF66;padding:12px;text-align:center;background:#000080}
+.badge{display:inline-block;width:88px;height:31px;box-sizing:border-box;border:1px solid #FFFFFF;font-family:Arial,sans-serif;font-size:9px;font-weight:700;line-height:1.1;padding:3px;text-align:center;vertical-align:middle}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.wordart::before,.wordart::after{content:"~*~";margin:0 .25em}
+.deco::before{content:"✦ ";color:#FFFF66}.deco::after{content:" :)";color:#FFFF66}
+.bevel.small{font-size:12px;padding:4px 8px}.meta{color:#C0C0C0;font-family:Arial,sans-serif;font-size:13px}
+.exit{position:fixed;right:16px;bottom:16px;z-index:20;padding:10px 16px;background:#FFFFFF;color:#2A1E2C;border:2px solid #2A1E2C;font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:600;cursor:pointer;box-shadow:4px 4px 0 #2A1E2C}
+table.plain{border-collapse:collapse;width:100%}table.plain td{border:1px solid #6666CC;padding:4px 8px}
+/* Single post */
+.g-prose{color:#FFFFFF;font-size:18px;line-height:1.6}.g-prose p{margin:0 0 1em}.g-prose .gap{color:#C0C0C0;font-family:"VT323",monospace;font-size:20px;text-align:center}
+.g-ref{color:#FFFF66;font-family:Arial,sans-serif;font-size:12px;font-weight:700}
+.g-note{float:right;clear:right;width:230px;margin:4px 0 12px 20px;padding:10px;background:#FFFFCC;color:#000000;border:2px solid #000000;box-shadow:4px 4px 0 #FF00CC;font-family:"Comic Sans MS","Comic Neue",cursive;font-size:14px;line-height:1.4}
+.fn{position:relative}.g-fn{display:inline-block;vertical-align:super;font-family:Arial,sans-serif;font-size:12px;font-weight:700;color:#FFFF66 !important;margin-left:2px}
+.g-tip{position:absolute;left:-12px;bottom:calc(100% + 6px);width:300px;padding:6px 8px;background:#FFFFE1;color:#000000;border:1px solid #000000;font-family:Tahoma,Arial,sans-serif;font-size:13px;line-height:1.4;visibility:hidden;z-index:5}
+.fn:hover .g-tip,.fn:focus-within .g-tip{visibility:visible}
+.g-fig{margin:16px 0}.g-fig img{display:block;width:100%;height:auto;border:4px ridge #C0C0C0}
+.player{display:flex;align-items:center;gap:10px;margin-top:14px;padding:6px;background:#C0C0C0;border:3px outset #E8E8E8;max-width:460px}
+.lcd{flex:1;display:flex;justify-content:space-between;gap:8px;padding:4px 8px;background:#001A00;border:2px inset #808080;color:#00FF00;font-size:18px}
+@media (max-width:700px){.g-note{float:none;display:block;width:auto;margin:8px 0}}
+/* Phones */
+@media (max-width:700px){
+.g-wrap{padding:12px 10px 88px !important}
+.g-head{gap:8px !important}.g-head svg{width:36px !important;height:auto !important;flex:none}
+.wordart{font-size:40px;letter-spacing:0}.wordart::before,.wordart::after{margin:0 .1em}
+.g-grid{grid-template-columns:minmax(0,1fr) !important;gap:10px !important}
+.g-side{padding:8px !important}
+.g-side .bevel{margin:0}
+.g-side nav[aria-label="Main"] .bevel:last-child{grid-column:1/-1}
+.g-main{padding:14px 12px !important}
+.exit{right:10px;bottom:10px;padding:8px 12px;font-size:13px}
+.g-side nav{display:flex;flex-wrap:wrap;gap:6px}.g-side .bevel{flex:1 1 auto;padding:5px 8px;font-size:13px}
+.g-side .bevel.small{font-size:12px;padding:4px 6px}
+.g-side nav[aria-label="Main"] .bevel:last-child{grid-column:auto}
+.g-side .rainbow{margin:8px 0}
+.g-side>div:last-child{flex-direction:row !important;justify-content:center}
+.g-book{grid-template-columns:minmax(0,1fr) !important;justify-items:center;text-align:center;gap:12px !important}
+.g-book img{width:140px !important}
+.player{flex-direction:column;align-items:stretch}.lcd{flex-direction:column;gap:0;font-size:17px}
+}
+@media (prefers-reduced-motion: reduce){.marquee span{animation:none;padding-left:0}.new{animation:none}}
+.geo{--sparkle:#FFFF66,#FF00CC,#66CCFF,#00FF00,#FFFFFF;--win:#C0C0C0;--win-title:linear-gradient(90deg,#000080,#1084D0);--dial-ms:3600}
+.sparks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+.dialup{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;background:#008080;transition:opacity .35s steps(4)}
+.dialup.done{opacity:0;pointer-events:none}
+.dialup[hidden]{display:none}
+.win{width:min(420px,calc(100vw - 32px));background:var(--win);color:#000000;border:2px outset #FFFFFF;box-shadow:2px 2px 0 #000000;font-family:Tahoma,Arial,sans-serif;font-size:13px}
+.win-title{display:flex;justify-content:space-between;align-items:center;padding:3px 4px 3px 6px;background:var(--win-title);color:#FFFFFF;font-weight:700}
+.win-x{width:18px;height:16px;padding:0;background:var(--win);border:2px outset #FFFFFF;font:700 11px/1 Tahoma,Arial,sans-serif;color:#000000;cursor:pointer}
+.win-body{display:flex;gap:16px;padding:16px}
+.modem{flex:none;width:64px;height:48px}
+.modem .pulse{animation:hop 1.2s steps(4) infinite}
+.modem .pulse:nth-of-type(2){animation-delay:.3s}.modem .pulse:nth-of-type(3){animation-delay:.6s}
+@keyframes hop{0%,100%{opacity:.15}50%{opacity:1}}
+.win-status{margin:0 0 10px;min-height:2.6em}
+.win-bar{height:18px;border:2px inset #FFFFFF;background:#FFFFFF;padding:2px;box-sizing:border-box}
+.win-bar span{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#000080 0 10px,transparent 10px 12px);transition:width .4s steps(6)}
+.win-foot{display:flex;justify-content:flex-end;padding:0 16px 14px}
+.win-btn{min-width:84px;padding:4px 12px;background:var(--win);border:2px outset #FFFFFF;font:13px Tahoma,Arial,sans-serif;color:#000000;cursor:pointer}
+.win-btn:active{border-style:inset}
+.win-btn:focus-visible,.win-x:focus-visible{outline:1px dotted #000000;outline-offset:-5px}
+@media (prefers-reduced-motion: reduce){.dialup{display:none}.sparks{display:none}}
