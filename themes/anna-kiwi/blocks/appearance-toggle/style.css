@@ -10,8 +10,11 @@
 	gap: var(--wp--preset--spacing--10);
 }
 
-/* The buttons only work with JavaScript, which sets data-mode first. */
-:root:not([data-mode]) .wp-block-anna-kiwi-appearance-toggle {
+/*
+ * The buttons only work with JavaScript, which sets data-mode first.
+ * The editor canvas never gets data-mode, so it is left out.
+ */
+:root:not([data-mode]) body:not(.editor-styles-wrapper) .wp-block-anna-kiwi-appearance-toggle {
 	display: none;
 }
 

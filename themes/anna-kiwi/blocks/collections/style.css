@@ -31,8 +31,11 @@
 	gap: var(--wp--preset--spacing--10);
 }
 
-/* The buttons need JavaScript, which sets data-mode on <html>; the rail still swipes. */
-:root:not([data-mode]) .anna-kiwi-collections__pagers {
+/*
+ * The buttons need JavaScript, which sets data-mode on <html>; the rail still
+ * swipes. The editor canvas never gets data-mode, so it is left out.
+ */
+:root:not([data-mode]) body:not(.editor-styles-wrapper) .anna-kiwi-collections__pagers {
 	display: none;
 }
 
