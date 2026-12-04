@@ -52,3 +52,11 @@ function anna_kiwi_register_blocks() {
 	}
 }
 add_action( 'init', 'anna_kiwi_register_blocks' );
+
+/**
+ * Load the dot field on every front-end view.
+ */
+function anna_kiwi_enqueue_dots() {
+	wp_enqueue_script( 'anna-kiwi-dots' );
+}
+add_action( 'wp_enqueue_scripts', 'anna_kiwi_enqueue_dots' );
