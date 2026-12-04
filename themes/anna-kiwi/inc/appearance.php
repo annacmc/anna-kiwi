@@ -193,6 +193,7 @@ function anna_kiwi_appearance_bootstrap() {
 		. "d.dataset.mode=m==='night'||m==='day'?m:matchMedia('(prefers-color-scheme: dark)').matches?'night':'day'"
 		. '})(document.documentElement)';
 
-	wp_print_inline_script_tag( $script );
+	// Jetpack Boost moves scripts to the footer unless told to leave them.
+	wp_print_inline_script_tag( $script, array( 'data-jetpack-boost' => 'ignore' ) );
 }
 add_action( 'wp_head', 'anna_kiwi_appearance_bootstrap', 1 );
