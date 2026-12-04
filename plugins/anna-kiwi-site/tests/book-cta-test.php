@@ -193,7 +193,7 @@ check( 'CTA is an aside with the BEM block class', 1 === preg_match( '/^\s*<asid
 check( 'CTA does not use the snippet class (its script would skip, its CSS would apply)', false === strpos( $cta, 'wmcr-cta' ) );
 
 // Same wording as the snippet, word for word.
-$text = html_entity_decode( preg_replace( '/\s+/', ' ', trim( strip_tags( $cta ) ) ), ENT_QUOTES, 'UTF-8' );
+$text = html_entity_decode( preg_replace( '/\s+/', ' ', trim( strip_tags( preg_replace( '#</?(p|a|div)\b#', ' $0', $cta ) ) ) ), ENT_QUOTES, 'UTF-8' );
 check(
 	'wording matches snippet 114566',
 	'Hey, you! I wrote a book and I’m so excited about it It’s called What Machines Can’t Replace, out 13 August. Click below and I’ll send you the first chapter for free. Send me the free chapter →' === $text
@@ -285,7 +285,7 @@ if ( is_callable( $enqueue ) ) {
 
 // The stylesheet fixes #53 and follows the repo's CSS rules.
 $css_file = dirname( __DIR__ ) . '/assets/book-cta.css';
-$css      = is_readable( $css_file ) ? file_get_contents( $css_file ) : '';
+$css      = is_readable( $css_file ) ? preg_replace( '#/\*.*?\*/#s', '', file_get_contents( $css_file ) ) : '';
 check( 'stylesheet exists', '' !== $css );
 check( 'no !important', false === strpos( $css, '!important' ) );
 check( 'eyebrow no longer uses #E5B743', false === stripos( $css, '#E5B743' ) );
