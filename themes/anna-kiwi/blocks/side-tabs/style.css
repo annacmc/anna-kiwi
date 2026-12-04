@@ -1,0 +1,78 @@
+/**
+ * Side tabs.
+ *
+ * Each tab shows its icon at the right edge and slides open on hover or
+ * focus. side-tabs.js places the column and sets is-on-band when the tab sits
+ * over the theme colour, so the tab turns white there.
+ *
+ * @package anna-kiwi
+ */
+
+.wp-block-anna-kiwi-side-tabs {
+	position: fixed;
+	top: 50%;
+	right: 0;
+	z-index: 10;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: var(--wp--preset--spacing--10);
+	transform: translateY(-50%);
+}
+
+.wp-block-anna-kiwi-side-tabs.is-placed {
+	transform: none;
+}
+
+.anna-kiwi-tab {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--20);
+	padding: var(--wp--preset--spacing--10) var(--wp--preset--spacing--30) var(--wp--preset--spacing--10) var(--wp--preset--spacing--10);
+	background-color: var(--wp--preset--color--band);
+	color: var(--wp--preset--color--ink);
+	font-size: var(--wp--preset--font-size--xs);
+	text-decoration: none;
+	white-space: nowrap;
+	transform: translateX(calc(100% - var(--wp--preset--spacing--40)));
+}
+
+.anna-kiwi-tab svg {
+	flex: none;
+}
+
+.anna-kiwi-tab.is-on-band {
+	background-color: var(--wp--preset--color--white);
+}
+
+.anna-kiwi-tab:hover,
+.anna-kiwi-tab:focus-visible {
+	background-color: var(--wp--preset--color--ink);
+	color: var(--wp--preset--color--white);
+	text-decoration: none;
+	transform: translateX(0);
+}
+
+:root[data-mode="night"] .anna-kiwi-tab:hover,
+:root[data-mode="night"] .anna-kiwi-tab:focus-visible {
+	background-color: var(--wp--preset--color--white);
+	color: var(--wp--preset--color--ink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.anna-kiwi-tab {
+		transition: transform 0.35s var(--wp--custom--ease), background-color 0.3s ease, color 0.3s ease;
+	}
+}
+
+@media (max-width: 900px), (hover: none) {
+	.wp-block-anna-kiwi-side-tabs {
+		display: none;
+	}
+}
+
+/* In the editor, show the tabs in place instead of fixed to the window. */
+.editor-styles-wrapper .wp-block-anna-kiwi-side-tabs {
+	position: static;
+	transform: none;
+}

@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "anna-kiwi/side-tabs",
+	"title": "Side tabs",
+	"category": "theme",
+	"icon": "menu-alt3",
+	"description": "The items of the Side tabs menu, as tabs on the right edge of wide screens. Edit the items and their icons in Appearance → Menus.",
+	"textdomain": "anna-kiwi",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false
+	},
+	"editorScript": "anna-kiwi-blocks-editor",
+	"viewScript": "anna-kiwi-side-tabs",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}
