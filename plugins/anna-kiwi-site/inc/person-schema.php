@@ -21,7 +21,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 const ANNA_KIWI_SITE_PERSON_ID = 'https://anna.kiwi/#anna';
 
 /**
- * The sameAs list, the same as the baseline (docs/baseline/). It must match
+ * The sameAs list: the baseline (docs/baseline/), with the Wikidata form from
+ * docs/decisions/0007-wikidata-url-form.md. It must match
  * anna.kiwi and whatmachinescantreplace.com. Written out in full here, so a
  * migration's search-and-replace cannot change the blog's own address.
  *
@@ -46,7 +47,7 @@ function anna_kiwi_site_person_same_as() {
 		'https://amazon.com.au/stores/Anna-McPhee/author/B013L5KJPG',
 		'https://openlibrary.org/authors/OL16381061A/Anna_McPhee',
 		'https://authors.org.nz/author/annamcphee/',
-		'https://wikidata.org/wiki/Q139793812',
+		'https://www.wikidata.org/wiki/Q139793812',
 		'https://gravatar.com/annacmc',
 	);
 }
