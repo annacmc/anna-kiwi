@@ -18,6 +18,9 @@
 	align-items: flex-end;
 	gap: var(--wp--preset--spacing--10);
 	transform: translateY(-50%);
+
+	/* The column is as wide as the widest open tab; let clicks through it. */
+	pointer-events: none;
 }
 
 .wp-block-anna-kiwi-side-tabs.is-placed {
@@ -35,6 +38,7 @@
 	text-decoration: none;
 	white-space: nowrap;
 	transform: translateX(calc(100% - var(--wp--preset--spacing--40)));
+	pointer-events: auto;
 }
 
 .anna-kiwi-tab svg {
