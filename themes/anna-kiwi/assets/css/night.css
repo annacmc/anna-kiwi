@@ -45,6 +45,17 @@ body {
 	}
 }
 
+/*
+ * The Jetpack like button is a light page in a cross-origin iframe. When the
+ * page's colour scheme is dark and the iframe's is not, the browser paints an
+ * opaque white backdrop behind it, so it shows as a bare white bar. A light
+ * scheme on the iframe keeps it transparent. Jetpack already passes the page's
+ * text colour into the widget, so its text stays readable on night paper.
+ */
+.jetpack-likes-widget-wrapper .post-likes-widget {
+	color-scheme: light;
+}
+
 :root[data-theme="pink"] {
 	--wp--preset--color--band: var(--anna-kiwi-band-pink);
 }
