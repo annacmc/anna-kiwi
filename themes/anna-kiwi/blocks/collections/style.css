@@ -31,6 +31,11 @@
 	gap: var(--wp--preset--spacing--10);
 }
 
+/* The buttons need JavaScript, which sets data-mode on <html>; the rail still swipes. */
+:root:not([data-mode]) .anna-kiwi-collections__pagers {
+	display: none;
+}
+
 .anna-kiwi-collections__pager {
 	width: var(--wp--custom--tap-target);
 	height: var(--wp--custom--tap-target);
