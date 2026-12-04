@@ -11,6 +11,7 @@
 	var names = [
 		'anna-kiwi/appearance-toggle',
 		'anna-kiwi/side-tabs',
+		'anna-kiwi/collections',
 	];
 
 	names.forEach( function ( name ) {

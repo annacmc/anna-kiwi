@@ -1,0 +1,172 @@
+/**
+ * Collections: a rail of whole cards, 3, 2 or 1 at a time.
+ *
+ * @package anna-kiwi
+ */
+
+.wp-block-anna-kiwi-collections {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--20);
+}
+
+.anna-kiwi-collections__head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.anna-kiwi-collections__title {
+	margin: 0;
+	font-family: inherit;
+	font-size: var(--wp--preset--font-size--xs);
+	font-weight: 400;
+	letter-spacing: 0.1em;
+	line-height: var(--wp--custom--line-height--body);
+	text-transform: uppercase;
+}
+
+.anna-kiwi-collections__pagers {
+	display: flex;
+	gap: var(--wp--preset--spacing--10);
+}
+
+.anna-kiwi-collections__pager {
+	width: var(--wp--custom--tap-target);
+	height: var(--wp--custom--tap-target);
+	padding: 0;
+	border: var(--wp--custom--border) solid var(--wp--custom--fg);
+	background-color: var(--wp--preset--color--paper);
+	color: var(--wp--custom--fg);
+	font: inherit;
+	font-size: var(--wp--preset--font-size--s);
+	cursor: pointer;
+}
+
+.anna-kiwi-collections__pager:hover:not(:disabled) {
+	background-color: var(--wp--preset--color--band);
+	color: var(--wp--preset--color--ink);
+}
+
+.anna-kiwi-collections__pager:disabled {
+	opacity: 0.3;
+	cursor: default;
+}
+
+.anna-kiwi-collections__rail {
+	display: flex;
+	gap: var(--wp--preset--spacing--20);
+	margin: calc(-1 * var(--wp--preset--spacing--10)) 0 0;
+	padding: var(--wp--preset--spacing--10) 0 0;
+	list-style: none;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	scrollbar-width: none;
+}
+
+.anna-kiwi-collections__rail::-webkit-scrollbar {
+	display: none;
+}
+
+.anna-kiwi-collections__rail:focus-visible {
+	outline: 2px solid var(--wp--custom--fg);
+	outline-offset: 4px;
+}
+
+.anna-kiwi-collections__item {
+	display: flex;
+	flex: 0 0 calc((100% - 2 * var(--wp--preset--spacing--20)) / 3);
+	scroll-snap-align: start;
+}
+
+@media (max-width: 900px) {
+	.anna-kiwi-collections__item {
+		flex-basis: calc((100% - var(--wp--preset--spacing--20)) / 2);
+	}
+}
+
+@media (max-width: 600px) {
+	.anna-kiwi-collections__item {
+		flex-basis: 100%;
+	}
+}
+
+.anna-kiwi-collections__card {
+	box-sizing: border-box;
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--40);
+	min-height: calc(var(--wp--preset--spacing--40) * 5.5);
+	padding: var(--wp--preset--spacing--30);
+	border: var(--wp--custom--border) solid var(--wp--custom--fg);
+	background-color: var(--wp--preset--color--paper);
+	color: var(--wp--custom--fg);
+	text-decoration: none;
+}
+
+/* Every third card, starting with the second, is the theme colour. */
+.anna-kiwi-collections__item:nth-child(3n + 2) .anna-kiwi-collections__card {
+	background-color: var(--wp--preset--color--band);
+	color: var(--wp--preset--color--ink);
+}
+
+.anna-kiwi-collections__card:hover {
+	text-decoration: none;
+}
+
+.anna-kiwi-collections__meta {
+	display: flex;
+	justify-content: space-between;
+	font-size: var(--wp--preset--font-size--xs);
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.anna-kiwi-collections__meta span + span {
+	text-transform: none;
+}
+
+.anna-kiwi-collections__body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--20);
+}
+
+.anna-kiwi-collections__name {
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--l);
+	font-weight: 900;
+	line-height: var(--wp--custom--line-height--display);
+	text-box: trim-both cap alphabetic;
+}
+
+.anna-kiwi-collections__foot {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+	gap: var(--wp--preset--spacing--20);
+}
+
+.anna-kiwi-collections__line {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.anna-kiwi-collections__card,
+	.anna-kiwi-collections__arrow {
+		transition: transform 0.3s var(--wp--custom--ease);
+	}
+
+	.anna-kiwi-collections__card:hover {
+		transform: translateY(-4px);
+	}
+
+	.anna-kiwi-collections__card:hover .anna-kiwi-collections__arrow {
+		transform: translateX(6px);
+	}
+}
