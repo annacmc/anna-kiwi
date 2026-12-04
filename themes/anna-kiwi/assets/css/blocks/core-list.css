@@ -1,0 +1,20 @@
+.wp-block-post-content ul.wp-block-list {
+	padding-left: 0;
+	list-style: none;
+}
+
+.wp-block-post-content ul.wp-block-list > li {
+	position: relative;
+	margin-bottom: var(--wp--preset--spacing--20);
+	padding-left: var(--wp--preset--spacing--30);
+}
+
+.wp-block-post-content ul.wp-block-list > li::before {
+	content: "";
+	position: absolute;
+	top: 0.62em;
+	left: 0;
+	width: var(--wp--preset--spacing--10);
+	height: var(--wp--preset--spacing--10);
+	background-color: var(--wp--preset--color--band);
+}

@@ -1,0 +1,9 @@
+.wp-block-post-date.is-style-year-label {
+	margin: var(--wp--preset--spacing--20) 0 0;
+	color: var(--wp--preset--color--ink-soft);
+	font-family: var(--wp--preset--font-family--display);
+	font-size: var(--wp--preset--font-size--l);
+	font-weight: 900;
+	line-height: 0.9;
+	text-box: trim-both cap alphabetic;
+}

@@ -1,0 +1,40 @@
+.wp-block-jetpack-subscriptions .wp-block-jetpack-subscriptions__form-elements {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	row-gap: var(--wp--preset--spacing--20);
+}
+
+.wp-block-jetpack-subscriptions #subscribe-email,
+.wp-block-jetpack-subscriptions #subscribe-submit {
+	margin: 0;
+}
+
+.wp-block-jetpack-subscriptions #subscribe-field {
+	box-sizing: border-box;
+	width: calc(7 * var(--wp--preset--spacing--40));
+	color: var(--wp--preset--color--ink);
+	font-family: inherit;
+	line-height: 1.25;
+}
+
+.wp-block-jetpack-subscriptions #subscribe-submit .wp-block-button__link {
+	font-family: inherit;
+	font-weight: 500;
+	line-height: 1.25;
+	cursor: pointer;
+}
+
+.wp-block-jetpack-subscriptions #subscribe-submit .wp-block-button__link:hover {
+	background-color: var(--wp--preset--color--white);
+	color: var(--wp--preset--color--ink);
+}
+
+@media (max-width: 600px) {
+	.wp-block-jetpack-subscriptions,
+	.wp-block-jetpack-subscriptions #subscribe-email,
+	.wp-block-jetpack-subscriptions #subscribe-field {
+		flex: 1 1 100%;
+		width: 100%;
+	}
+}

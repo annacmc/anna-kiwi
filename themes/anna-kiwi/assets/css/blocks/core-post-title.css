@@ -1,0 +1,12 @@
+.wp-block-post-title.is-style-full-stop::after {
+	content: ".";
+	color: var(--wp--preset--color--band);
+}
+
+.wp-block-post-title a {
+	text-decoration: none;
+}
+
+.wp-block-post-title a:hover {
+	text-decoration: underline;
+}

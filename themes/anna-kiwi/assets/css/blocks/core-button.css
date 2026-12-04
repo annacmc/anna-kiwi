@@ -1,0 +1,39 @@
+.wp-block-button__link {
+	font-weight: 500;
+	line-height: 1.25;
+}
+
+.wp-block-button.is-style-outline .wp-block-button__link {
+	border: var(--wp--custom--border) solid currentColor;
+	padding: var(--wp--custom--control-padding) var(--wp--preset--spacing--30);
+	font-weight: 400;
+}
+
+.wp-block-button:not(.is-style-text-link) .wp-block-button__link:hover {
+	background-color: var(--wp--preset--color--white);
+	color: var(--wp--preset--color--ink);
+}
+
+.wp-block-button.is-style-text-link .wp-block-button__link {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font-weight: 400;
+	line-height: inherit;
+	text-decoration: underline;
+}
+
+.wp-block-button.is-style-text-link .wp-block-button__link:hover {
+	text-decoration-thickness: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.wp-block-button:not(.is-style-text-link) .wp-block-button__link {
+		transition: transform 0.3s var(--wp--custom--ease), background-color 0.3s ease, color 0.3s ease;
+	}
+
+	.wp-block-button:not(.is-style-text-link) .wp-block-button__link:hover {
+		transform: translateY(-2px);
+	}
+}

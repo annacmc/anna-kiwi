@@ -1,0 +1,40 @@
+.wp-block-group.is-style-surface {
+	background-color: var(--wp--custom--surface);
+	color: var(--wp--preset--color--white);
+}
+
+.wp-block-group.is-style-surface a:where(:not(.wp-element-button)) {
+	color: var(--wp--preset--color--band);
+}
+
+.wp-block-group.is-style-surface a:where(:not(.wp-element-button)):hover {
+	color: var(--wp--preset--color--white);
+}
+
+.wp-block-group.is-style-placeholder {
+	padding: var(--wp--preset--spacing--20);
+	border: var(--wp--custom--border) dashed currentColor;
+	font-size: var(--wp--preset--font-size--xs);
+}
+
+footer.wp-block-template-part > .wp-block-group.is-style-surface > .wp-block-group:last-child {
+	color: color-mix(in srgb, var(--wp--preset--color--white) 70%, var(--wp--custom--surface));
+}
+
+.wp-block-group.is-style-surface .wp-block-site-title a {
+	color: inherit;
+}
+
+.wp-block-group.is-style-surface .wp-block-navigation .wp-block-navigation-item__content {
+	color: var(--wp--preset--color--band);
+	text-decoration: underline;
+}
+
+.wp-block-group.is-style-surface .wp-block-navigation .wp-block-navigation-item__content:hover {
+	color: var(--wp--preset--color--white);
+}
+
+.wp-block-group.is-style-surface.is-layout-flex > .wp-block-group {
+	flex: 999 1 420px;
+	min-width: 0;
+}

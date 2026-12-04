@@ -1,0 +1,66 @@
+.wp-block-post-comments-form .comment-reply-title {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.wp-block-post-comments-form form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--20);
+}
+
+.wp-block-post-comments-form form > p {
+	flex: 1 1 100%;
+	margin: 0;
+}
+
+.wp-block-post-comments-form .comment-form-author,
+.wp-block-post-comments-form .comment-form-email {
+	flex: 1 1 calc(5 * var(--wp--preset--spacing--40));
+}
+
+.wp-block-post-comments-form label {
+	display: block;
+	margin-bottom: var(--wp--preset--spacing--10);
+	font-size: var(--wp--preset--font-size--xs);
+}
+
+.wp-block-post-comments-form input:not([type="submit"]):not([type="checkbox"]),
+.wp-block-post-comments-form textarea {
+	box-sizing: border-box;
+	width: 100%;
+	padding: var(--wp--custom--control-padding) var(--wp--preset--spacing--20);
+	border: var(--wp--custom--border) solid currentColor;
+	border-radius: 0;
+	background-color: var(--wp--preset--color--paper);
+	color: inherit;
+	font: inherit;
+	line-height: 1.5;
+	resize: vertical;
+}
+
+.wp-block-post-comments-form .comment-form-cookies-consent label {
+	display: inline;
+}
+
+.wp-block-post-comments-form input[type="submit"] {
+	padding: var(--wp--custom--control-padding) var(--wp--preset--spacing--30);
+	border: var(--wp--custom--border) solid currentColor;
+	border-radius: 0;
+	background-color: var(--wp--custom--fg);
+	color: var(--wp--preset--color--paper);
+	font: inherit;
+	font-weight: 500;
+	line-height: 1.25;
+	cursor: pointer;
+}
+
+.wp-block-post-comments-form input[type="submit"]:hover {
+	border-color: var(--wp--preset--color--band);
+	background-color: var(--wp--preset--color--band);
+	color: var(--wp--preset--color--ink);
+}
