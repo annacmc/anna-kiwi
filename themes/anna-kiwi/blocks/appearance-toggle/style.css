@@ -37,11 +37,6 @@
 	cursor: pointer;
 }
 
-/* As in the design: 28px wide, 44px tall. WCAG 2.2 AA asks for 24px. */
-.anna-kiwi-appearance__swatch {
-	width: calc(var(--wp--custom--swatch) * 2);
-}
-
 .anna-kiwi-appearance__swatch span {
 	box-sizing: border-box;
 	width: var(--wp--custom--swatch);
