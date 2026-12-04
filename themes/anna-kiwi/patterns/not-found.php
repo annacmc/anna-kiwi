@@ -28,11 +28,7 @@
 <!-- wp:search {"label":"Search the blog","showLabel":false,"placeholder":"Search the blog","buttonText":"Search","buttonPosition":"button-outside","buttonUseIcon":false} /--></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"metadata":{"name":"Placeholder: anna-kiwi/botanical, sprig (Prompt 4)"},"className":"is-style-placeholder","layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-placeholder"><!-- wp:paragraph -->
-<p>Placeholder for anna-kiwi/botanical (sprig variation). Built in Prompt 4. Hidden on the site.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
+<!-- wp:anna-kiwi/botanical {"variant":"sprig"} /--></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"metadata":{"name":"Recent writing"},"style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->

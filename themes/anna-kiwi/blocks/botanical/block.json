@@ -1,0 +1,52 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "anna-kiwi/botanical",
+	"title": "Botanical",
+	"category": "design",
+	"icon": "palmtree",
+	"description": "A line drawing that draws itself once when it scrolls into view.",
+	"textdomain": "anna-kiwi",
+	"attributes": {
+		"variant": {
+			"type": "string",
+			"enum": [ "flower", "sprig", "runner" ],
+			"default": "flower"
+		}
+	},
+	"variations": [
+		{
+			"name": "flower",
+			"title": "Botanical: flower",
+			"description": "Two stems with a flower and leaves. Sits on the top edge of the next block.",
+			"attributes": { "variant": "flower" },
+			"isDefault": true,
+			"scope": [ "inserter", "transform" ],
+			"isActive": [ "variant" ]
+		},
+		{
+			"name": "sprig",
+			"title": "Botanical: sprig",
+			"description": "One tall stem with leaves.",
+			"attributes": { "variant": "sprig" },
+			"scope": [ "inserter", "transform" ],
+			"isActive": [ "variant" ]
+		},
+		{
+			"name": "runner",
+			"title": "Botanical: runner",
+			"description": "A low vine that runs across, for use between sections.",
+			"attributes": { "variant": "runner" },
+			"scope": [ "inserter", "transform" ],
+			"isActive": [ "variant" ]
+		}
+	],
+	"supports": {
+		"html": false,
+		"spacing": { "margin": true }
+	},
+	"editorScript": "anna-kiwi-blocks-editor",
+	"viewScript": "anna-kiwi-botanical",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

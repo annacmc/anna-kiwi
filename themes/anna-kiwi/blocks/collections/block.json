@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "anna-kiwi/collections",
+	"title": "Collections",
+	"category": "theme",
+	"icon": "category",
+	"description": "Cards for the child categories of Blog, most posts first, with previous and next buttons.",
+	"textdomain": "anna-kiwi",
+	"attributes": {
+		"parent": {
+			"type": "string",
+			"default": "blog"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "anna-kiwi-blocks-editor",
+	"viewScript": "anna-kiwi-collections",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

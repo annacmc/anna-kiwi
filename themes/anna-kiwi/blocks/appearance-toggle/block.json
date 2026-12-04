@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "anna-kiwi/appearance-toggle",
+	"title": "Appearance toggle",
+	"category": "theme",
+	"icon": "art",
+	"description": "Colour theme dots, the day and night button, and the MENU button that opens the full-screen menu on phones and tablets.",
+	"textdomain": "anna-kiwi",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false
+	},
+	"editorScript": "anna-kiwi-blocks-editor",
+	"viewScript": "anna-kiwi-appearance",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

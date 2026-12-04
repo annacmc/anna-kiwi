@@ -11,6 +11,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 require_once get_theme_file_path( 'inc/block-bindings.php' );
 require_once get_theme_file_path( 'inc/render.php' );
+require_once get_theme_file_path( 'inc/appearance.php' );
+require_once get_theme_file_path( 'inc/icons.php' );
+require_once get_theme_file_path( 'inc/side-tabs.php' );
+require_once get_theme_file_path( 'inc/collections.php' );
+require_once get_theme_file_path( 'inc/scripts.php' );
 
 /**
  * Load the root stylesheet and the night mode custom properties on the front end.
@@ -257,7 +262,6 @@ function anna_kiwi_register_block_styles() {
 		),
 		'core/navigation'            => array(
 			'main-menu' => __( 'Main menu', 'anna-kiwi' ),
-			'side-tabs' => __( 'Side tabs', 'anna-kiwi' ),
 		),
 		'core/post-navigation-link'  => array(
 			'card-previous' => __( 'Card, previous', 'anna-kiwi' ),

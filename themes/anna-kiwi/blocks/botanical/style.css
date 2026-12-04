@@ -1,0 +1,62 @@
+/**
+ * Botanical separator.
+ *
+ * Drawn by default. botanical.js adds is-armed (paths hidden) and then
+ * is-seen (paths drawn) when 60% of the drawing is in view. Without
+ * JavaScript, or with reduced motion, the drawing simply shows.
+ *
+ * @package anna-kiwi
+ */
+
+.wp-block-anna-kiwi-botanical {
+	display: flex;
+	color: var(--wp--custom--fg);
+	line-height: 0;
+	pointer-events: none;
+}
+
+.wp-block-anna-kiwi-botanical svg {
+	max-width: 100%;
+	height: auto;
+}
+
+/* The flower stands on the top edge of the block after it, at the page margin. */
+.wp-block-anna-kiwi-botanical.is-variant-flower {
+	padding-inline-start: var(--wp--custom--gutter);
+	margin-block-end: calc(-1 * var(--wp--custom--border));
+}
+
+.wp-block-anna-kiwi-botanical.is-variant-flower + * {
+	margin-block-start: 0;
+}
+
+.wp-block-anna-kiwi-botanical.is-variant-sprig {
+	flex: none;
+}
+
+.wp-block-anna-kiwi-botanical.is-variant-runner {
+	justify-content: center;
+}
+
+.anna-kiwi-botanical__drawing.is-armed path {
+	stroke-dasharray: 1;
+	stroke-dashoffset: 1;
+}
+
+/* The transition starts only on is-seen, so arming hides the paths at once. */
+.anna-kiwi-botanical__drawing.is-seen path {
+	stroke-dashoffset: 0;
+	transition: stroke-dashoffset 2.4s cubic-bezier(0.45, 0.05, 0.35, 1);
+}
+
+.anna-kiwi-botanical__drawing.is-seen path + path {
+	transition-duration: 1.8s;
+	transition-delay: 1s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.anna-kiwi-botanical__drawing.is-armed path {
+		stroke-dashoffset: 0;
+		transition: none;
+	}
+}

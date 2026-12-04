@@ -18,6 +18,7 @@ function anna_kiwi_register_block_bindings() {
 		array(
 			'label'              => __( 'Site data', 'anna-kiwi' ),
 			'get_value_callback' => 'anna_kiwi_site_data_value',
+			'uses_context'       => array( 'postId' ),
 		)
 	);
 }
@@ -32,11 +33,13 @@ add_action( 'init', 'anna_kiwi_register_block_bindings' );
  * - copyright: "© 2026 Anna McPhee", with the current year and the site title.
  * - post-count: "78 posts", the number of posts the main query found.
  * - result-count: "12 results", the same number, worded for search.
+ * - reading-time: "9 min read // 2,043 words", for the current post.
  *
- * @param array $source_args Arguments from the block's metadata.bindings entry.
+ * @param array         $source_args    Arguments from the block's metadata.bindings entry.
+ * @param WP_Block|null $block_instance Block that asks, for its postId context.
  * @return string|null The value, or null for an unknown key.
  */
-function anna_kiwi_site_data_value( array $source_args ) {
+function anna_kiwi_site_data_value( array $source_args, $block_instance = null ) {
 	$key = isset( $source_args['key'] ) ? $source_args['key'] : '';
 
 	switch ( $key ) {
@@ -62,7 +65,31 @@ function anna_kiwi_site_data_value( array $source_args ) {
 			$found = (int) $GLOBALS['wp_query']->found_posts;
 			/* translators: %s: number of search results. */
 			return sprintf( _n( '%s result', '%s results', $found, 'anna-kiwi' ), number_format_i18n( $found ) );
+
+		case 'reading-time':
+			$post_id = isset( $block_instance->context['postId'] ) ? (int) $block_instance->context['postId'] : get_the_ID();
+			$words   = anna_kiwi_word_count( (string) get_post_field( 'post_content', $post_id ) );
+			$minutes = max( 1, (int) round( $words / 230 ) );
+			/* translators: 1: reading time in minutes, 2: number of words. */
+			return sprintf( __( '%1$s min read // %2$s words', 'anna-kiwi' ), number_format_i18n( $minutes ), number_format_i18n( $words ) );
 	}
 
 	return null;
+}
+
+/**
+ * Count the words a reader sees in post content.
+ *
+ * Block comments, tags and shortcodes are removed. A word is any
+ * run of letters or numbers, so macrons, apostrophes and hyphens count
+ * right (Māori, don't, well-known, 2,043).
+ *
+ * @param string $content Raw post content.
+ * @return int Number of words.
+ */
+function anna_kiwi_word_count( $content ) {
+	$text = wp_strip_all_tags( strip_shortcodes( $content ) );
+	$text = html_entity_decode( $text, ENT_QUOTES, 'UTF-8' );
+
+	return (int) preg_match_all( "/[\\p{L}\\p{N}]+(?:(?:['’\\-]|(?<=\\p{N})[.,](?=\\p{N}))[\\p{L}\\p{N}]+)*/u", $text );
 }
