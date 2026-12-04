@@ -1,0 +1,4 @@
+.wp-block-heading.is-style-full-stop::after {
+	content: ".";
+	color: var(--wp--preset--color--band);
+}

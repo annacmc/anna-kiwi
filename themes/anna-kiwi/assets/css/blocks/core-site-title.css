@@ -1,0 +1,105 @@
+.wp-block-site-title.is-style-name-large,
+.wp-block-site-title.is-style-name-small {
+	position: relative;
+	z-index: 1;
+	align-self: flex-end;
+	margin: 0;
+	font-family: var(--wp--preset--font-family--display);
+	font-weight: 900;
+	line-height: 0.8;
+	letter-spacing: -0.01em;
+	white-space: nowrap;
+}
+
+.wp-block-site-title.is-style-name-large {
+	font-size: var(--wp--custom--name-large);
+}
+
+.wp-block-site-title.is-style-name-small {
+	font-size: var(--wp--custom--name-small);
+}
+
+.wp-block-site-title.is-style-name-large a,
+.wp-block-site-title.is-style-name-small a {
+	text-decoration: none;
+}
+
+.wp-block-site-title.is-style-name-large a::after,
+.wp-block-site-title.is-style-name-small a::after {
+	content: ".";
+	color: var(--wp--preset--color--ink);
+}
+
+.wp-block-site-title.is-style-full-stop a {
+	text-decoration: none;
+}
+
+.wp-block-site-title.is-style-full-stop a::after {
+	content: ".";
+	color: var(--wp--preset--color--band);
+}
+
+.anna-kiwi-vine-anchor {
+	display: inline-block;
+	position: relative;
+	width: 0;
+	height: 0;
+	vertical-align: baseline;
+}
+
+.anna-kiwi-vine {
+	position: absolute;
+	left: -0.15em;
+	bottom: -0.1em;
+	width: 0.8em;
+	height: 1em;
+	overflow: visible;
+	pointer-events: none;
+}
+
+.anna-kiwi-vine g {
+	stroke-width: 6;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.anna-kiwi-vine__back {
+	stroke: var(--wp--preset--color--ink);
+}
+
+.anna-kiwi-vine__front {
+	stroke: var(--wp--preset--color--band);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.anna-kiwi-vine path[pathLength] {
+		stroke-dasharray: 1;
+		stroke-dashoffset: 1;
+		animation: anna-kiwi-vine 4.5s cubic-bezier(0.45, 0.05, 0.35, 1) 0.5s forwards;
+	}
+}
+
+@keyframes anna-kiwi-vine {
+	to {
+		stroke-dashoffset: 0;
+	}
+}
+
+@media (max-width: 600px) {
+	.wp-block-group:has(> .wp-block-site-title.is-style-name-large),
+	.wp-block-group:has(> .wp-block-site-title.is-style-name-small) {
+		flex-direction: column-reverse;
+		align-items: stretch;
+	}
+
+	.wp-block-group:has(> .wp-block-site-title.is-style-name-large) > .wp-block-group,
+	.wp-block-group:has(> .wp-block-site-title.is-style-name-small) > .wp-block-group {
+		align-self: flex-end;
+		padding-bottom: 0;
+	}
+
+	.wp-block-site-title.is-style-name-large,
+	.wp-block-site-title.is-style-name-small {
+		align-self: flex-start;
+	}
+}

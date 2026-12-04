@@ -1,0 +1,35 @@
+.wp-block-post-terms.is-style-tag {
+	display: inline-block;
+	align-self: flex-start;
+	width: fit-content;
+	padding: 0.46em 0.77em;
+	background-color: var(--wp--preset--color--band);
+	color: var(--wp--preset--color--ink);
+	font-size: var(--wp--preset--font-size--xs);
+	font-weight: 500;
+	letter-spacing: 0.1em;
+	line-height: 1.3;
+	text-transform: uppercase;
+}
+
+.wp-block-post-terms.is-style-tag a {
+	text-decoration: none;
+}
+
+.wp-block-post-terms__prefix {
+	margin-inline-end: var(--wp--preset--spacing--20);
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.wp-block-post-terms.taxonomy-post_tag {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	column-gap: var(--wp--preset--spacing--30);
+	row-gap: var(--wp--preset--spacing--10);
+}
+
+.wp-block-post-terms.taxonomy-post_tag .wp-block-post-terms__separator {
+	display: none;
+}
