@@ -13,16 +13,10 @@
  * @package anna-kiwi-site
  */
 
-/*
- * Planned work:
- *
- * - Book call to action after post content.
- *   Replaces WPCode snippet 114566.
- */
-
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+require_once __DIR__ . '/inc/book-cta.php';
 require_once __DIR__ . '/inc/collection-short-line.php';
 require_once __DIR__ . '/inc/person-schema.php';
