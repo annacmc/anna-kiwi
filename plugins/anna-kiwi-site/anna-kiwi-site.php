@@ -20,3 +20,4 @@ if ( ! defined( 'ABSPATH' ) ) {
 require_once __DIR__ . '/inc/book-cta.php';
 require_once __DIR__ . '/inc/collection-short-line.php';
 require_once __DIR__ . '/inc/person-schema.php';
+require_once __DIR__ . '/inc/profile-page.php';
