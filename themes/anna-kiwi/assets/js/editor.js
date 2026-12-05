@@ -13,6 +13,7 @@
 		'anna-kiwi/side-tabs',
 		'anna-kiwi/collections',
 		'anna-kiwi/botanical',
+		'anna-kiwi/footer-menu',
 	];
 
 	names.forEach( function ( name ) {
