@@ -37,6 +37,7 @@ Each block is in `blocks/` and is rendered on the server.
 ### Templates and parts
 
 - **Templates** for the front page, blog, single post, page, archive, category, search and 404.
+- **`page-about.html`** is used only for the page with the slug `about`. It matches `page.html`, but blocks set to full width can go out to the wide size (972px), so the life story has room. Other blocks keep the 640px reading width.
 - **Template parts:** `header`, `header-small` (inner pages) and `footer`.
 
 ### Patterns
