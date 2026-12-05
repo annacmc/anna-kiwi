@@ -1,0 +1,43 @@
+/**
+ * On this page: contents list and reading progress. Printed by inc/contents.php on long posts only.
+ *
+ * @package anna-kiwi
+ */
+/* On this page: a quiet contents list whose rail fills as you read.
+   Phones and laptops: one folded "Contents" row under the title, and a 2px line along the top of the screen.
+   Wide screens: the list sits in a free margin (see the note on placement below) and the rail is the progress line. */
+.wp-block-post-content h2{position:relative;scroll-margin-top:var(--wp--preset--spacing--40)}
+.ak-contents-hash{position:absolute;right:100%;padding-right:10px;color:var(--wp--preset--color--ink-soft);text-decoration:none;font-family:var(--wp--preset--font-family--body);font-weight:400;font-size:var(--wp--preset--font-size--s);line-height:inherit;opacity:0;transition:opacity .2s ease}
+.wp-block-post-content h2:hover .ak-contents-hash,.ak-contents-hash:focus-visible{opacity:1}
+.ak-contents{margin:0 0 var(--wp--preset--spacing--40);font-size:var(--wp--preset--font-size--xs);line-height:1.45}
+.ak-contents summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--wp--preset--spacing--20);padding:12px 0;border-top:1px solid color-mix(in srgb,var(--wp--custom--fg) 14%,var(--wp--preset--color--paper));border-bottom:1px solid color-mix(in srgb,var(--wp--custom--fg) 14%,var(--wp--preset--color--paper));font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.ak-contents summary::-webkit-details-marker{display:none}
+.ak-contents-count{font-weight:400;letter-spacing:0;text-transform:none;color:var(--wp--preset--color--ink-soft)}
+.ak-contents-chev{transition:transform .25s ease}
+.ak-contents details[open] .ak-contents-chev{transform:rotate(180deg)}
+.ak-contents summary:focus-visible,.ak-contents a:focus-visible,.ak-contents-hash:focus-visible{outline:2px solid var(--wp--custom--fg);outline-offset:3px}
+.ak-contents-body{display:flex;gap:14px;padding:var(--wp--preset--spacing--20) 0 var(--wp--preset--spacing--10)}
+.ak-contents-rail{position:relative;flex:none;width:2px;background:color-mix(in srgb,var(--wp--custom--fg) 12%,var(--wp--preset--color--paper))}
+.ak-contents-fill{position:absolute;left:0;top:0;width:2px;height:calc(var(--read,0) * 100%);background:var(--wp--preset--color--band);transition:height .12s linear}
+.ak-contents-fill::after{content:"";position:absolute;left:-3px;bottom:-4px;width:8px;height:8px;border-radius:50%;background:var(--wp--preset--color--band);box-shadow:0 0 0 2px var(--wp--preset--color--paper)}
+.ak-contents ol{list-style:none;margin:0;padding:0;min-width:0}
+.ak-contents li{margin:0;padding:0}
+.ak-contents li::before{display:none}
+.ak-contents a{display:block;padding:3px 0;color:var(--wp--preset--color--ink-soft);text-decoration:none;transition:color .2s ease}
+.ak-contents a:hover,.ak-contents a[aria-current="location"]{color:var(--wp--custom--fg)}
+.ak-contents a[aria-current="location"]{font-weight:500}
+.ak-read-line{position:fixed;top:0;left:0;right:0;height:2px;z-index:60;pointer-events:none}
+.ak-read-line span{display:block;height:100%;width:calc(var(--read,0) * 100%);background:var(--wp--preset--color--band);transition:width .12s linear}
+/* Where the list goes is decided by contents.js and written to <html data-ak-contents>:
+   right: no sidenotes or wide figures, so the empty notes column holds the list (from 1100px, where that column exists)
+   left:  the notes column is in use, so the list takes the left margin (from 1350px)
+   fold:  no room in either margin, so the folded row and the top line are used */
+[data-ak-contents="right"] .wp-block-post-content,[data-ak-contents="left"] .wp-block-post-content{position:relative}
+[data-ak-contents="right"] .ak-contents,[data-ak-contents="left"] .ak-contents{position:absolute;top:0;bottom:0;margin:0}
+[data-ak-contents="right"] .ak-contents{left:calc(100% + 72px);width:220px}
+[data-ak-contents="left"] .ak-contents{right:calc(100% + 32px);width:140px}
+[data-ak-contents="right"] .ak-contents details,[data-ak-contents="left"] .ak-contents details{position:sticky;top:var(--wp--preset--spacing--40)}
+[data-ak-contents="right"] .ak-contents summary,[data-ak-contents="left"] .ak-contents summary{display:none}
+[data-ak-contents="right"] .ak-contents-body,[data-ak-contents="left"] .ak-contents-body{padding:0}
+[data-ak-contents="right"] .ak-read-line,[data-ak-contents="left"] .ak-read-line{display:none}
+@media (prefers-reduced-motion:reduce){.ak-contents-fill,.ak-read-line span,.ak-contents a,.ak-contents-chev,.ak-contents-hash{transition:none}}
