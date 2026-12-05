@@ -18,6 +18,12 @@
 	margin: 0;
 }
 
+/* On WordPress.com, Jetpack swaps the fields for one box in a div. Without a
+   basis it shrinks to the width of its text in the flex row. */
+.wp-block-post-comments-form form > .jetpack-comments {
+	flex: 1 1 100%;
+}
+
 .wp-block-post-comments-form .comment-form-author,
 .wp-block-post-comments-form .comment-form-email {
 	flex: 1 1 calc(5 * var(--wp--preset--spacing--40));
