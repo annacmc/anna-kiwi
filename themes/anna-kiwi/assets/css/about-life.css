@@ -1,0 +1,79 @@
+/**
+ * About me life story: one pen line drawn by scrolling.
+ * Everything is scoped to .ak-life and uses the theme's colour presets, so day, night and the
+ * pink, sage and blue themes all work. Loaded only on pages that contain the story (inc/about-life.php).
+ *
+ * @package anna-kiwi
+ */
+.ak-life{--fg:var(--wp--custom--fg,#2A1E2C);--paper:var(--wp--preset--color--paper,#FFFFFF);--band:var(--wp--preset--color--band,#F2C9C4);--ink:var(--wp--preset--color--ink,#2A1E2C);font-family:var(--wp--preset--font-family--body,Inter,sans-serif)}
+/* About me life story. Everything is scoped to .ak-life and uses the theme's colour tokens:
+   --fg (ink on paper), --paper, --band (theme colour), --ink (ink on the band). */
+.ak-life{--ak-w:2px;position:relative;overflow-x:clip;max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,96px) clamp(20px,4vw,56px) max(clamp(96px,12vw,180px),20vh);color:var(--fg);box-sizing:border-box}
+.ak-life *,.ak-life *::before,.ak-life *::after{box-sizing:border-box}
+.ak-title{margin:0 0 clamp(48px,7vw,96px);font-family:var(--wp--preset--font-family--display,'Saira Extra Condensed',sans-serif);font-weight:900;font-size:clamp(48px,7vw,72px);line-height:.9;letter-spacing:-.01em}
+.ak-stop{color:var(--band)}
+.ak-line{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:2}
+.ak-main{fill:none;stroke:var(--fg);stroke-width:var(--ak-w);stroke-linecap:round;stroke-linejoin:round}
+.ak-pen{visibility:hidden}
+.ak-pen circle{fill:var(--band);stroke:var(--fg);stroke-width:2}
+.ak-chapters{list-style:none;margin:0;padding:0;position:relative}
+.ak-ch{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin:0 0 240px}
+.ak-ch:last-child{margin-bottom:0}
+.ak-flip{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr)}
+.ak-flip .ak-scene{order:2}
+.ak-scene{margin:0;min-width:0}
+.ak-art{display:block;width:100%;height:auto;overflow:visible}
+.ak-guide{fill:none;stroke:none}
+.ak-mv{transform-box:fill-box;transform-origin:50% 50%}
+.ak-mv[data-o="top"]{transform-origin:50% 0}.ak-mv[data-o="bottom"]{transform-origin:50% 100%}.ak-mv[data-o="bl"]{transform-origin:0 100%}.ak-mv[data-o="tr"]{transform-origin:100% 0}
+.ak-mv[data-mv="sway"],.ak-mv[data-mv="flag"],.ak-mv[data-mv="ribbon"]{transform-origin:50% 0}
+.ak-mv[data-mv="chicken"],.ak-mv[data-mv="leaf"]{transform-origin:50% 100%}
+.ak-mv[data-mv="paddle"]{transform-origin:50% 50%}
+.ak-mv[data-mv="kayak"]{transform-origin:30% 80%}
+.ak-ink path{fill:none;stroke:var(--fg);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ak-ink .ak-fill{fill:var(--paper)}
+.ak-ink .ak-band{fill:var(--band)}
+.ak-ink .ak-dot{fill:var(--fg)}
+.ak-ink .ak-faint{stroke-width:1;opacity:.45}
+.ak-cap{max-width:30em;min-width:0;position:relative;z-index:3}
+.ak-num{display:block;margin:0 0 8px;font-size:13px;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+.ak-h{margin:0 0 16px;font-family:var(--wp--preset--font-family--display,'Saira Extra Condensed',sans-serif);font-weight:900;font-size:clamp(32px,4vw,40px);line-height:.9}
+.ak-ph{margin:0;font-size:18px;line-height:1.6}
+.ak-hl{color:inherit;text-decoration:none;padding:0 .15em;margin:0 -.05em;border-radius:2px;background:linear-gradient(transparent 52%,var(--band) 52%);transition:background-size .2s}
+.ak-hl:hover,.ak-hl:focus-visible{background:var(--band);color:var(--ink)}
+/* night: light text on a pink block is hard to read, so the link takes the theme colour as text with a thin rule under it */
+.ak-more{margin:16px 0 0;font-size:15px;line-height:1.6;overflow-wrap:anywhere}
+.ak-more a{color:inherit;text-decoration:underline;text-decoration-color:var(--band);text-decoration-thickness:2px;text-underline-offset:3px}
+.ak-more a:hover,.ak-more a:focus-visible{text-decoration-color:currentColor}
+.ak-h-count{font-size:clamp(56px,8vw,96px);font-variant-numeric:tabular-nums}
+.ak-h-count [data-ak-count-word]{font-size:.42em;letter-spacing:.02em}
+.ak-year{display:inline-block;margin-left:8px;font-size:13px;letter-spacing:.1em}
+.ak-chip{display:inline-block;margin-right:6px;padding:3px 8px;background:var(--band);color:var(--ink);font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;vertical-align:2px}
+.ak-count{margin:0 0 16px;font-family:var(--wp--preset--font-family--display,'Saira Extra Condensed',sans-serif);font-weight:900;font-size:clamp(56px,8vw,96px);line-height:.9;font-variant-numeric:tabular-nums}
+.ak-count [data-ak-count-word]{font-size:.4em;letter-spacing:.02em}
+@media (max-width:700px){
+  .ak-ch{grid-template-columns:minmax(0,1fr);gap:20px}
+  .ak-flip{grid-template-columns:minmax(0,1fr)}
+  .ak-flip .ak-scene{order:0}
+  .ak-ph{font-size:16px}
+  .ak-cap{position:relative;z-index:3;background:var(--paper);padding:12px 0;box-shadow:0 0 0 12px var(--paper)}
+}
+/* scene 9: the last view keeps moving after you stop scrolling */
+.ak-flutter{transform-box:fill-box;transform-origin:50% 0;animation:ak-flutter 2.6s ease-in-out infinite}
+@keyframes ak-flutter{0%,100%{transform:rotate(-6deg) skewX(4deg)}50%{transform:rotate(6deg) skewX(-4deg)}}
+.ak-hop{transform-box:fill-box;transform-origin:50% 100%;animation:ak-hop 7s ease-in-out infinite}
+@keyframes ak-hop{0%,40%,100%{transform:none}
+ 6%{transform:translateY(-6px) rotate(-6deg)}12%{transform:scale(1.06,.94)}14%{transform:none}
+ 20%{transform:translateY(-6px) rotate(-6deg)}26%{transform:scale(1.06,.94)}28%{transform:none}}
+.ak-rays{transform-box:view-box;transform-origin:540px 104px;animation:ak-spin 40s linear infinite}
+@keyframes ak-spin{to{transform:rotate(360deg)}}
+.ak-sun{transform-box:fill-box;transform-origin:50% 50%;animation:ak-glow 5s ease-in-out infinite}
+@keyframes ak-glow{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.ak-flutter,.ak-hop,.ak-rays,.ak-sun{animation:none}}
+/* pinning wrapper made by about-life.js: the stage holds the page still while the line catches up */
+.ak-pin{position:relative}
+.ak-stage{position:sticky;top:0;height:100vh;overflow:hidden}
+@media (prefers-reduced-motion:reduce){.ak-stage{position:static;height:auto;overflow:visible}}
+:root[data-mode="night"] .ak-life .ak-hl{color:var(--band);background:linear-gradient(transparent 88%,color-mix(in srgb,var(--band) 55%,transparent) 88%)}
+:root[data-mode="night"] .ak-life .ak-hl:hover,:root[data-mode="night"] .ak-life .ak-hl:focus-visible{background:var(--band);color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-mode]) .ak-life .ak-hl{color:var(--band);background:linear-gradient(transparent 88%,color-mix(in srgb,var(--band) 55%,transparent) 88%)}:root:not([data-mode]) .ak-life .ak-hl:hover,:root:not([data-mode]) .ak-life .ak-hl:focus-visible{background:var(--band);color:var(--ink)}}
