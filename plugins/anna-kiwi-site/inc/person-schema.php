@@ -22,16 +22,16 @@ const ANNA_KIWI_SITE_PERSON_ID = 'https://anna.kiwi/#anna';
 
 /**
  * The sameAs list: the baseline (docs/baseline/), with the Wikidata form from
- * docs/decisions/0007-wikidata-url-form.md. It must match
- * anna.kiwi and whatmachinescantreplace.com. Written out in full here, so a
- * migration's search-and-replace cannot change the blog's own address.
+ * docs/decisions/0007-wikidata-url-form.md. blog.anna.kiwi is left out because
+ * it now redirects to anna.kiwi. It must match whatmachinescantreplace.com.
+ * Written out in full here, so a migration's search-and-replace cannot change
+ * these addresses.
  *
  * @return string[]
  */
 function anna_kiwi_site_person_same_as() {
 	return array(
 		'https://anna.kiwi/',
-		'https://blog.anna.kiwi/',
 		'https://whatmachinescantreplace.com/',
 		'https://substack.com/@annamcphee',
 		'https://distantsignal.substack.com/',
