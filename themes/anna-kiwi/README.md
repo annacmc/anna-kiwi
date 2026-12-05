@@ -30,6 +30,7 @@ Each block is in `blocks/` and is rendered on the server.
 | --- | --- |
 | `anna-kiwi/appearance-toggle` | The colour dots, the day and night button, and the menu button for phones and tablets |
 | `anna-kiwi/side-tabs` | Tabs on the right edge of wide screens, from the Side tabs menu |
+| `anna-kiwi/footer-menu` | One footer column of links, from a footer menu |
 | `anna-kiwi/collections` | Cards for the child categories of Blog, with previous and next buttons |
 | `anna-kiwi/botanical` | A line drawing that draws itself once when it scrolls into view |
 
@@ -57,6 +58,13 @@ Each block is in `blocks/` and is rendered on the server.
 1. In **Appearance → Menus**, edit the menu assigned to the **Side tabs** location.
 2. Each top-level item becomes a tab. Pick an icon for each one.
 3. Items that link to `#` or have no link stay hidden until they have a page.
+
+### Footer links
+
+1. In **Appearance → Menus**, edit the menus assigned to **Footer: first column** and **Footer: second column**.
+2. The menu's name is the column heading.
+3. To mark a profile link as yours (for example Mastodon), put `me` in the item's **Link relationship (XFN)** field. Turn that field on under **Screen Options** if you cannot see it.
+4. Items that link to `#` or have no link stay hidden. A column with no menu assigned does not show.
 
 ### Collection cards
 
@@ -90,6 +98,7 @@ The cards show a category's **Short line** when the `anna-kiwi-site` plugin is a
 The tests are plain PHP and need no WordPress. Run them from the root of the repository:
 
 ```sh
+php tests/theme/menus-test.php
 php tests/theme/side-tabs-test.php
 php tests/theme/asset-versions-test.php
 ```
