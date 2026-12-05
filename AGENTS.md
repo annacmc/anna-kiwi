@@ -27,9 +27,8 @@ This repository is public. Never commit anything secret or private.
 
 | Site | Role |
 | --- | --- |
-| Pressable live site | Do not change until Phase 5 |
-| WordPress.com copy | Staging. A merge to `trunk` deploys the theme here |
-| anna.kiwi | Entity home |
+| anna.kiwi on WordPress.com | The live site and the entity home. blog.anna.kiwi redirects here. A merge to `trunk` deploys the theme here, so it is live straight away |
+| Old Pressable site | No longer serves the domain. Do not change it |
 | whatmachinescantreplace.com | Book site |
 
 ## Checks before a pull request is ready
