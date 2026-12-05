@@ -329,7 +329,8 @@
     scenes.forEach(function (svg, i) {
       var La = lens[idxCache[i].a], Lb = lens[idxCache[i].b], prevEnd = i ? lens[idxCache[i - 1].b] : 0;
       var st = i ? La - 0.7 * (La - prevEnd) : -0.35 * (Lb - La), en = La + 0.45 * (Lb - La);
-      var prog = clamp((L - st) / Math.max(1, en - st)), list = inks[i], n = list.length;
+      // Scene 1 is the first thing on screen, so it is always fully drawn; the others draw in as the pen reaches them.
+      var prog = i ? clamp((L - st) / Math.max(1, en - st)) : 1, list = inks[i], n = list.length;
       list.forEach(function (p, j) { if (!p.closest('[data-draw],[data-mv=typing]')) p.style.strokeDashoffset = String(1 - clamp((prog - (j / n) * 0.55) / 0.45)); });
       var hl = holds[i] || [];
       movers[i].forEach(function (el, k) {
