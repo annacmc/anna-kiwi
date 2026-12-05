@@ -93,6 +93,10 @@ $wikidata = array_search( 'https://wikidata.org/wiki/Q139793812', $same_as, true
 check( 'baseline has the old Wikidata form', false !== $wikidata );
 $same_as[ $wikidata ] = 'https://www.wikidata.org/wiki/Q139793812';
 
+// blog.anna.kiwi now redirects to anna.kiwi, so it is no longer a separate profile.
+$same_as = array_values( array_diff( $same_as, array( 'https://blog.anna.kiwi/' ) ) );
+check( 'baseline listed blog.anna.kiwi', count( $same_as ) === count( $person['sameAs'] ) - 1 );
+
 check( 'plugin registers a wpseo_schema_graph filter after snippet 114400 (priority > 20)', (bool) array_filter( array_keys( isset( $anna_kiwi_test_filters['wpseo_schema_graph'] ) ? $anna_kiwi_test_filters['wpseo_schema_graph'] : array() ), fn( $p ) => $p > 20 ) );
 
 // A guest author who is not the site's Person must not change.
@@ -119,7 +123,7 @@ $article = nodes_of( $output, 'Article' );
 check( 'Article author points at #anna', isset( $article[0]['author']['@id'] ) && $new_id === $article[0]['author']['@id'] );
 check( 'Article publisher points at #anna', isset( $article[0]['publisher']['@id'] ) && $new_id === $article[0]['publisher']['@id'] );
 
-check( 'sameAs equals the baseline list, in order, with the Wikidata form from decision 0007', isset( $site_person[0]['sameAs'] ) && $same_as === $site_person[0]['sameAs'] );
+check( 'sameAs equals the baseline list, in order, with the Wikidata form from decision 0007 and without blog.anna.kiwi', isset( $site_person[0]['sameAs'] ) && $same_as === $site_person[0]['sameAs'] );
 
 // sameAs is set even when an earlier filter rewrote it (the copy's address).
 $rewritten                        = $graph;
@@ -127,7 +131,7 @@ $index                            = array_search( $person, $rewritten, true );
 $rewritten[ $index ]['sameAs'][1] = 'http://localhost:8888/';
 $fixed                            = run_filter( $rewritten );
 $fixed_person                     = is_array( $fixed ) ? nodes_of( $fixed, 'Person' ) : array();
-check( 'a rewritten sameAs entry is put back to https://blog.anna.kiwi/', isset( $fixed_person[0]['sameAs'] ) && $same_as === $fixed_person[0]['sameAs'] );
+check( 'a rewritten sameAs entry is replaced by the plugin list', isset( $fixed_person[0]['sameAs'] ) && $same_as === $fixed_person[0]['sameAs'] );
 
 $guest_out = array_values( array_filter( nodes_of( $output, 'Person' ), fn( $n ) => 'Guest' === ( $n['name'] ?? '' ) ) );
 check( 'a different Person is left alone', isset( $guest_out[0] ) && $guest === $guest_out[0] );
