@@ -1,0 +1,75 @@
+# Checks that run on every pull request to trunk.
+# AGENTS.md asks for a valid theme.json and no PHP warnings before a pull
+# request is ready; this runs those checks instead of relying on memory.
+name: Checks
+
+on:
+  pull_request:
+    branches:
+      - trunk
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  json:
+    name: JSON and theme.json
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Every JSON file parses
+        run: |
+          status=0
+          while IFS= read -r -d '' file; do
+            if ! jq empty "$file"; then
+              echo "::error file=$file::Not valid JSON"
+              status=1
+            fi
+          done < <(find themes plugins -name '*.json' -not -path '*/node_modules/*' -print0)
+          exit $status
+
+      - name: Install the schema checker
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet check-jsonschema==0.33.0 requests==2.32.3
+
+      - name: theme.json and style variations match the theme.json schema
+        run: |
+          "$RUNNER_TEMP/venv/bin/check-jsonschema" \
+            --schemafile https://schemas.wp.org/trunk/theme.json \
+            themes/anna-kiwi/theme.json themes/anna-kiwi/styles/*.json
+
+      - name: block.json files match the block.json schema
+        run: |
+          "$RUNNER_TEMP/venv/bin/check-jsonschema" \
+            --schemafile https://schemas.wp.org/trunk/block.json \
+            themes/anna-kiwi/blocks/*/block.json
+
+  php:
+    name: PHP lint and tests
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: PHP version
+        run: php --version
+
+      - name: No PHP syntax errors
+        run: |
+          status=0
+          while IFS= read -r -d '' file; do
+            php -l "$file" > /dev/null || status=1
+          done < <(find themes plugins tests -name '*.php' -print0)
+          exit $status
+
+      - name: Plain PHP tests
+        run: |
+          status=0
+          for file in tests/theme/*-test.php plugins/*/tests/*-test.php; do
+            echo "::group::$file"
+            php "$file" || status=1
+            echo "::endgroup::"
+          done
+          exit $status
