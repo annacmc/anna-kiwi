@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Anna Kiwi Site
  * Plugin URI:  https://github.com/annacmc/anna-kiwi
- * Description: Site-only functionality for blog.anna.kiwi.
+ * Description: Site-only functionality for anna.kiwi.
  * Version:     0.1.0
  * Author:      Anna McPhee
  * Author URI:  https://anna.kiwi
