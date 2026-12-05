@@ -77,3 +77,14 @@ a:hover {
 .wp-site-blocks > * {
 	margin-block: 0;
 }
+
+/*
+ * Older posts embed maps as raw iframes with a fixed width (640px on the
+ * Oaxaca guide). Core's constrained layout caps them at the content width,
+ * which is still wider than a phone, so keep them inside the column. The
+ * class beats core's layout rule without !important.
+ */
+.wp-block-post-content iframe {
+	box-sizing: border-box;
+	max-width: 100%;
+}
