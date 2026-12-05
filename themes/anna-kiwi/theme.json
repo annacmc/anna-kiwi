@@ -291,5 +291,6 @@
 			"area": "footer"
 		}
 	],
-	"customTemplates": []
+	"customTemplates": [],
+	"notARealKey": true
 }
