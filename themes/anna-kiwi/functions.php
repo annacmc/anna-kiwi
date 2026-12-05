@@ -17,6 +17,7 @@ require_once get_theme_file_path( 'inc/menus.php' );
 require_once get_theme_file_path( 'inc/side-tabs.php' );
 require_once get_theme_file_path( 'inc/collections.php' );
 require_once get_theme_file_path( 'inc/scripts.php' );
+require_once get_theme_file_path( 'inc/contents.php' );
 require_once get_theme_file_path( 'inc/about-life.php' );
 
 /**
