@@ -27,6 +27,8 @@ The plan has seven phases, from recording the site as it was to switching the do
 
 A merge to `trunk` runs [`wpcom.yml`](.github/workflows/wpcom.yml), which deploys `themes/anna-kiwi` to the live site on WordPress.com through WordPress.com GitHub Deployments. There is no separate staging site, so a merge is live within a minute or two. Check changes on a local Studio site first.
 
+The deployment does not include `plugins/anna-kiwi-site`. To update the plugin on the live site, zip the folder without its `tests/` folder and upload it in **Plugins → Add New → Upload Plugin**, replacing the installed copy. Then check the live structured data against [`docs/baseline/`](docs/baseline/).
+
 ## Working on it
 
 1. Run a local site with [WordPress Studio](https://developer.wordpress.com/studio/).
