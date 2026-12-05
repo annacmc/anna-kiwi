@@ -1,6 +1,6 @@
 # anna-kiwi
 
-The theme, site plugin, plan and decisions for the overhaul of [blog.anna.kiwi](https://blog.anna.kiwi), a WordPress site moving from Pressable to WordPress.com Business.
+The theme, site plugin, plan and decisions for the overhaul of [anna.kiwi](https://anna.kiwi), a WordPress site that moved from Pressable to WordPress.com Business. The old blog.anna.kiwi address redirects there.
 
 The overhaul brings a new design, one consistent identity in structured data across every site, and a set of small features built in the open. Claude Code leads, Codex reviews, and Anna merges.
 
@@ -15,7 +15,7 @@ The overhaul brings a new design, one consistent identity in structured data acr
 | [`docs/design/`](docs/design/) | The approved design, the handoff notes and the design tokens |
 | [`docs/baseline/`](docs/baseline/) | Structured data and meta tags as they were before the overhaul |
 | [`docs/decisions/`](docs/decisions/) | One short file per decision |
-| [`.github/workflows/`](.github/workflows/) | Deployment to the WordPress.com copy |
+| [`.github/workflows/`](.github/workflows/) | Deployment to the live site on WordPress.com |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/) | Issue templates |
 | [`AGENTS.md`](AGENTS.md) | Rules for coding agents |
 
@@ -25,7 +25,7 @@ The plan has seven phases, from recording the site as it was to switching the do
 
 ## How it is deployed
 
-A merge to `trunk` runs [`wpcom.yml`](.github/workflows/wpcom.yml), which deploys `themes/anna-kiwi` to the WordPress.com copy through WordPress.com GitHub Deployments. The copy is the staging site. The live site on Pressable does not change until the domain switch in Phase 5.
+A merge to `trunk` runs [`wpcom.yml`](.github/workflows/wpcom.yml), which deploys `themes/anna-kiwi` to the live site on WordPress.com through WordPress.com GitHub Deployments. There is no separate staging site, so a merge is live within a minute or two. Check changes on a local Studio site first.
 
 ## Working on it
 

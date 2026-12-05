@@ -1,6 +1,6 @@
 # Anna Kiwi theme
 
-A standalone block theme for [blog.anna.kiwi](https://blog.anna.kiwi). It is built from the approved design in [`docs/design/`](../../docs/design/).
+A standalone block theme for [anna.kiwi](https://anna.kiwi). It is built from the approved design in [`docs/design/`](../../docs/design/).
 
 - Requires WordPress 6.7 and PHP 7.2 or later.
 - Text domain: `anna-kiwi`.
@@ -105,7 +105,7 @@ php tests/theme/asset-versions-test.php
 
 ## Deployment
 
-A merge to `trunk` deploys this folder to the WordPress.com copy of the site. See the [repository README](../../README.md#how-it-is-deployed).
+A merge to `trunk` deploys this folder to the live site on WordPress.com. See the [repository README](../../README.md#how-it-is-deployed).
 
 ## Credits
 
